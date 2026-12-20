@@ -46,7 +46,7 @@ CONTEXT MENUS
 }
 /* install */
 .O19fZ13-A5w-.I9gEZvVo2Eg-.XIMPVrkcMWM-, .O19fZ13-A5w-.I9gEZvVo2Eg-.Download, .O19fZ13-A5w-.I9gEZvVo2Eg-.Update, .O19fZ13-A5w-.I9gEZvVo2Eg-.PreLoad, .O19fZ13-A5w-.I9gEZvVo2Eg-.Install, .O19fZ13-A5w-.I9gEZvVo2Eg-.Pause {
-  background: var(--ctp-blue) !important; /* This value is fighting a group of background:var(--ctp-accent-color);color:var(--ctp-base); somewhere else in the theme */
+  background: var(--ctp-blue);
   color: var(--ctp-base);
 }
 .OTYVuJUC6q4-.Download, .OTYVuJUC6q4-.Update, .OTYVuJUC6q4-.PreLoad, .OTYVuJUC6q4-.Resume, .OTYVuJUC6q4-.Pause, .OTYVuJUC6q4-.BorrowApp, .OTYVuJUC6q4-.Stop, .OTYVuJUC6q4-.Cancel, .OTYVuJUC6q4-.Install, .OTYVuJUC6q4-.PurchaseApp {
