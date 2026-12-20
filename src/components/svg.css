@@ -831,11 +831,11 @@ img[src="/steaminputglyphs/sd_ltrackpad_right.svg"] {
   filter: var(--ctp-text-filter);
 }
 
-.footericons_Light_2e0Fq .footericons_Background_I3P4e {
+/* Steam button icon */
+.BPpr5dZdGc4- .jlNNNIYiAYQ-, .dXUGCsJI9Qw- .QeQ6K92V-ik- {
   color: var(--ctp-text) !important;
 }
-
-._1LgIo8fAGnrgqGzZ7rU_9D,
-.JgT6ZW65muFgrXnrRrXyD {
-  color: var(--ctp-crust) !important;
+.LdHZSeIV2QE- .kDLUQwzOLcA-,
+.dXUGCsJI9Qw- .jlNNNIYiAYQ- {
+  color: var(--ctp-crust);
 }
