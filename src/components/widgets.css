@@ -36,15 +36,24 @@ CONTEXT MENUS
   filter: drop-shadow(0px 0px 8px rgba(var(--ctp-crust-rgb), 0.6));
 }
 /* play */
-._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused._Bg3uEpqC_Positive, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Stream, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Connect, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused._Zo4CIgjo_Launch, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.PlayMusic, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Play, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Resume, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.BorrowApp {
-  background: var(--ctp-green);
+.O19fZ13-A5w-.I9gEZvVo2Eg-.MgaegAYKrxw-, .O19fZ13-A5w-.I9gEZvVo2Eg-.Stream, .O19fZ13-A5w-.I9gEZvVo2Eg-.Connect, .O19fZ13-A5w-.I9gEZvVo2Eg-.Launch, .O19fZ13-A5w-.I9gEZvVo2Eg-.PlayMusic, .O19fZ13-A5w-.I9gEZvVo2Eg-.Play, .O19fZ13-A5w-.I9gEZvVo2Eg-.Resume, .O19fZ13-A5w-.I9gEZvVo2Eg-.BorrowApp {
+  background: var(--ctp-green) !important;
   color: var(--ctp-base);
+}
+.OTYVuJUC6q4-.Stream, .OTYVuJUC6q4-.Connect, .OTYVuJUC6q4-.Launch, .OTYVuJUC6q4-.PlayMusic, .OTYVuJUC6q4-.Play { /* adds a slight tint to the button when it's not focused */
+  background: color-mix(in oklab, var(--ctp-green) 20%, var(--ctp-base));
+  color: var(--ctp-text)
 }
 /* install */
-._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused._Bg3uEpqC_Emphasis, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Download, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Update, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.PreLoad, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Install, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Pause {
-  background: var(--ctp-blue);
+.O19fZ13-A5w-.I9gEZvVo2Eg-.XIMPVrkcMWM-, .O19fZ13-A5w-.I9gEZvVo2Eg-.Download, .O19fZ13-A5w-.I9gEZvVo2Eg-.Update, .O19fZ13-A5w-.I9gEZvVo2Eg-.PreLoad, .O19fZ13-A5w-.I9gEZvVo2Eg-.Install, .O19fZ13-A5w-.I9gEZvVo2Eg-.Pause {
+  background: var(--ctp-blue) !important; /* This value is fighting a group of background:var(--ctp-accent-color);color:var(--ctp-base); somewhere else in the theme */
   color: var(--ctp-base);
 }
+.OTYVuJUC6q4-.Download, .OTYVuJUC6q4-.Update, .OTYVuJUC6q4-.PreLoad, .OTYVuJUC6q4-.Resume, .OTYVuJUC6q4-.Pause, .OTYVuJUC6q4-.BorrowApp, .OTYVuJUC6q4-.Stop, .OTYVuJUC6q4-.Cancel, .OTYVuJUC6q4-.Install, .OTYVuJUC6q4-.PurchaseApp {
+  background: color-mix(in oklab, var(--ctp-blue) 20%, var(--ctp-base)); /* adds a slight tint to the button when it's not focused */
+  color: var(--ctp-text)
+}
+
 /* normal */
 ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused {
   background: var(--ctp-accent-color);
@@ -99,19 +108,19 @@ background: transparent;
 ._Bg3uEpqC_BasicContextMenuHeader {
   color: var(--ctp-text);
 }
-._Bg3uEpqC_contextMenuItem.Stream,
-._Bg3uEpqC_contextMenuItem.Connect,
-._Bg3uEpqC_contextMenuItem._Zo4CIgjo_Launch,
-._Bg3uEpqC_contextMenuItem.PlayMusic,
-._Bg3uEpqC_contextMenuItem.Play,
-._Bg3uEpqC_contextMenuItem.Resume,
-._Bg3uEpqC_contextMenuItem.BorrowApp,
-._Bg3uEpqC_contextMenuItem.Download,
-._Bg3uEpqC_contextMenuItem.Update,
-._Bg3uEpqC_contextMenuItem.PreLoad,
-._Bg3uEpqC_contextMenuItem.Install,
-._Bg3uEpqC_contextMenuItem.Pause,
-._Bg3uEpqC_contextMenuItem.Stop,
+/* ._Bg3uEpqC_contextMenuItem.Stream, */
+/* ._Bg3uEpqC_contextMenuItem.Connect, */
+/* ._Bg3uEpqC_contextMenuItem._Zo4CIgjo_Launch, */
+/* ._Bg3uEpqC_contextMenuItem.PlayMusic, */
+/* ._Bg3uEpqC_contextMenuItem.Play, */
+/* ._Bg3uEpqC_contextMenuItem.Resume, */
+/* ._Bg3uEpqC_contextMenuItem.BorrowApp, */
+/* ._Bg3uEpqC_contextMenuItem.Download, */
+/* ._Bg3uEpqC_contextMenuItem.Update, */
+/* ._Bg3uEpqC_contextMenuItem.PreLoad, */
+/* ._Bg3uEpqC_contextMenuItem.Install, */
+/* ._Bg3uEpqC_contextMenuItem.Pause, */
+/* ._Bg3uEpqC_contextMenuItem.Stop, lines are commented out because it will break the slight tint when the play/install buttons aren't focused */
 ._Bg3uEpqC_contextMenuItem._OOy9OAIj_moderation_cancel {
   color: var(--ctp-text);
   background-color: var(--ctp-base);
