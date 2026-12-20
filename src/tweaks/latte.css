@@ -1,6 +1,6 @@
 /* fix contrast and whatnot on latte */
 :root {
-    --ctp-darker-playbar: rgba(var(--ctp-surface0-rgb), .28) !important;
+  --ctp-darker-playbar: rgba(var(--ctp-surface0-rgb), .28) !important;
 }
 
 /* news preview text (class is broken, todo) */
