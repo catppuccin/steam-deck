@@ -1,0 +1,313 @@
+/*
+GAME VIEW
+*/
+
+._L3jh3XgZ_AppDetailsRoot {
+  background: rgba(var(--ctp-base-rgb), .65) !important;
+}
+._3FmxxjyWNHU1PrBGnBe6tm._2l416KfEtI4CL0mCUEmOBw {
+  background-image: radial-gradient(100% 100% at 45% 35%, var(--ctp-surface0) 0%, var(--ctp-base) 100%);
+}
+.BasicUI ._cuOVbdpY_PlayBarDetailLabel,
+.BasicUI ._cuOVbdpY_LastPlayed ._cuOVbdpY_LastPlayedInfo,
+.BasicUI ._ZKNBAAt9_Label ._ZKNBAAt9_LabelText {
+  color: var(--ctp-text);
+}
+.BasicUI ._cuOVbdpY_PlayBarLabel {
+  color: var(--ctp-subtext1);
+}
+.BasicUI ._wGpIi7EP_Green ._wGpIi7EP_ButtonChild.Focusable:focus,
+.BasicUI ._wGpIi7EP_Green ._wGpIi7EP_ButtonChild.Focusable:hover {
+  background: var(--ctp-green) !important;
+  color: var(--ctp-base);
+}
+.BasicUI ._2AzIX5kl9k6JnxLfR5H4kX.Focusable:focus {
+  background: var(--ctp-blue) !important;
+}
+.BasicUI ._wGpIi7EP_Green ._wGpIi7EP_ButtonChild.Focusable:focus ._wGpIi7EP_ButtonText,
+.BasicUI ._wGpIi7EP_Green ._wGpIi7EP_ButtonChild.Focusable:hover ._wGpIi7EP_ButtonText {
+  color: var(--ctp-base);
+}
+.BasicUI ._wGpIi7EP_ButtonChild.Focusable:focus {
+  background: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+.BasicUI ._wGpIi7EP_Green ._wGpIi7EP_ButtonChild.Focusable:focus._wGpIi7EP_StreamingSelector {
+  color: var(--ctp-base);
+  background: var(--ctp-accent-color)
+}
+.BasicUI ._wGpIi7EP_ButtonChild.Focusable:focus ._wGpIi7EP_ButtonText {
+  color: var(--ctp-base);
+}
+._gFV3re5o_FriendsPlayingNowBadge {
+  background: var(--ctp-green) !important;
+  color: var(--ctp-base);
+}
+._gFV3re5o_FriendsSectionPlayingNow ._gFV3re5o_PlayingNowBody {
+  background: var(--ctp-surface0);
+}
+.BasicUI ._cuOVbdpY_DetailsProgressContainer ._cuOVbdpY_DetailsProgressBar {
+  background: var(--ctp-accent-color);
+}
+.BasicUI ._PCGLx3qM_SummaryCarouselContainer {
+  background: var(--ctp-surface0);
+}
+/* Post Game summary card */
+.BasicUI ._b5AGtz9j_Event ._b5AGtz9j_EventHeadline {
+  background: var(--ctp-mantle);
+  color: var(--ctp-subtext0);
+}
+.BasicUI ._b5AGtz9j_Event ._b5AGtz9j_EventBody {
+  background: var(--ctp-surface0);
+  box-shadow: inset 0px 17px 20px rgba(var(--ctp-crust-rgb), 0.2);
+}
+/* dot before/after images */
+._1ms0i1dxwTqiqcXV59nenw {
+  background-color: var(--ctp-surface1);
+}
+/* screenshot shadow */
+._22q2XMkRbHZD96i_GXOaHh {
+  box-shadow: 2px 2px 8px var(--ctp-crust);
+}
+
+._b5AGtz9j_Event ._b5AGtz9j_EventHeadline a:-webkit-any-link {
+  color: var(--ctp-subtext1);
+}
+._b5AGtz9j_Event ._b5AGtz9j_EventHeadline ._b5AGtz9j_HeadlineGameName {
+  color: var(--ctp-rosewater);
+}
+._ss4TzIku_DeckVerifiedInfo {
+  background: var(--ctp-surface0);
+}
+._ss4TzIku_DeckVerifiedInfo ._ss4TzIku_Details {
+  background: var(--ctp-surface1);
+}
+.BasicUI ._SYeeec59_Anchor {
+  background: var(--ctp-surface0);
+}
+.BasicUI ._e6Lzgg6v_Highlight {
+  background: var(--ctp-mantle);
+}
+.BasicUI ._GWYRkBdJ_AchievementProgressContainer {
+  background: var(--ctp-crust);
+}
+.BasicUI ._GWYRkBdJ_AchievementProgressContainer ._GWYRkBdJ_AchievementProgress {
+  background: var(--ctp-accent-color);
+}
+._GWYRkBdJ_AchievementCarouselItem._GWYRkBdJ_Detailed {
+  background: var(--ctp-surface1);
+}
+
+/* your stuff card backgrounds */
+.BasicUI ._e6Lzgg6v_AppDetailsSectionContainer._e6Lzgg6v_RightColumnSection {
+  background: color-mix(in oklab, var(--ctp-surface0) 70%, var(--ctp-base));
+}
+
+._b5AGtz9j_PartnerEventMediumImage_Container {
+  background: var(--ctp-surface0);
+}
+.BasicUI ._JR2s0hTp_PostTextEntry ._JR2s0hTp_PostTextEntryArea {
+  background: var(--ctp-surface0);
+  color: var(--ctp-base);
+}
+.BasicUI ._cuOVbdpY_MenuButton:focus svg {
+  color: var(--ctp-base);
+}
+.BasicUI ._wGpIi7EP_Green ._wGpIi7EP_ButtonChild {
+  background: var(--ctp-surface0);
+}
+._cuOVbdpY_MenuButton {
+  background-color: var(--ctp-surface0);
+}
+._awNNWnmm_Tab._awNNWnmm_Selected {
+  background-color: var(--ctp-surface0);
+}
+._awNNWnmm_Selected {
+  color: var(--ctp-text);
+}
+._awNNWnmm_Tab._awNNWnmm_Selected.gpfocus {
+  background-color: var(--ctp-accent-color)
+}
+button._EifR99lo_Button.DialogButton.gpfocus.Primary,
+button._EifR99lo_Button.DialogButton:active.Primary,
+button._EifR99lo_Button.DialogButton:enabled.gpfocus.Primary,
+button._EifR99lo_Button.DialogButton:enabled:active.Primary,
+button._EifR99lo_Button.DialogButton:active.gpfocus.Primary,
+button._EifR99lo_Button.DialogButton:active:active.Primary,
+button._EifR99lo_Button.DialogButton:hover.gpfocus.Primary,
+button._EifR99lo_Button.DialogButton:hover:active.Primary,
+button._EifR99lo_Button.DialogButton:enabled:active:hover.gpfocus.Primary,
+button._EifR99lo_Button.DialogButton:enabled:active:hover:active.Primary {
+  background: var(--ctp-blue);
+  color: var(--ctp-base);
+}
+/* community page */
+.BasicUI ._-85o5-M_cGo-fefOuWwER ._23Pup1qLf91kwjALd-jFGc,
+._-85o5-M_cGo-fefOuWwER .xsBpzsjWWv0lqaQr0yzrG {
+  color: var(--ctp-subtext0);
+}
+.BasicUI ._1aP1bu_l_kDbKMN7XDNmzg ._3uabislt81gdMksbxzc-iN {
+  background: rgba(var(--ctp-base-rgb), 0.65);
+  backdrop-filter: blur(1px);
+}
+/* install glyph */
+:not(._wGpIi7EP_Disabled)>._wGpIi7EP_ButtonChild svg {
+  color: var(--ctp-text);
+  fill: var(--ctp-text);
+}
+/* play from arrow (with update) */
+.BasicUI ._2AzIX5kl9k6JnxLfR5H4kX._2q-gZ3XJzlvSGHSF-GvSmi {
+  background: var(--ctp-surface0);
+  color: var(--ctp-text);
+}
+.BasicUI ._2AzIX5kl9k6JnxLfR5H4kX.Focusable:focus._2q-gZ3XJzlvSGHSF-GvSmi {
+  background: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+/* update progress */
+._25YVDTaClw6Y2COPsU0UaV {
+  background-color: var(--ctp-surface0);
+}
+/* play from menu */
+._9zjx5-sflx5lN6kHWM5Mw.Focusable:focus {
+  background-color: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+/* hidden game indicator */
+.HeHYcNrMxDY4kBR7nF9EH svg {
+  filter: var(--ctp-red-filter);
+}
+.HeHYcNrMxDY4kBR7nF9EH svg._2rrEflBTTYjr5L0k5bZ73w {
+  filter: var(--ctp-base-filter) !important;
+}
+/* from steam family text */
+.z8GYwNt_nbBZrf7OVjs-s {
+  display: none;
+}
+/* friend played *time* recently */
+._1GCZAht_W2I3Elndk5cU0- ._1xGH4bGLz6sI7erzB8VWff {
+  color: var(--ctp-subtext0) !important;
+}
+/* latest news text */
+._SWtPeIkJ_ViewLastNews {
+  color: var(--ctp-subtext1);
+}
+/* no recent activity */
+._2-kDc3UDR-GN6V1lBpSupb, ._3UShzJcf4CyVupLSI3kqfD {
+  color: var(--ctp-overlay0);
+  border-color: var(--ctp-overlay0);
+}
+/* major update card */
+._3oMUSjOFNB0E9LWcL2sE7,
+.LibriMVXcLl1HB60ZUp78 {
+  background: transparent;
+}
+._39Zk32AvV5cr6g-83IVRVS {
+  box-shadow: none;
+  background: linear-gradient(to right in oklab, #199FFF00 0%, var(--ctp-sky) 18px, var(--ctp-blue) 50%, var(--ctp-sky) 100%);
+  border: none;
+}
+._29bW1yCn25VTm4bFameBaV,
+._3fsjzvni7TQ1NphLHM_5r3,
+._3zwBRDW1egliiT4pKYIXap {
+  text-shadow: none;
+}
+._3fsjzvni7TQ1NphLHM_5r3,
+._29bW1yCn25VTm4bFameBaV {
+  color: var(--ctp-mantle) !important;
+}
+._3zwBRDW1egliiT4pKYIXap {
+  color: var(--ctp-base) !important;
+}
+/* steam + r1 */
+._zjA7UbA1_ControllerInputDisplay ._zjA7UbA1_ChordControlBinding {
+  color: var(--ctp-text);
+}
+._zjA7UbA1_LargeChordRow ._zjA7UbA1_PlusSign {
+  margin-right: 8px;
+}
+/* achivement subtext */
+._GWYRkBdJ_AchievementCarouselItem._GWYRkBdJ_Detailed ._GWYRkBdJ_Description {
+  color: var(--ctp-subtext1);
+}
+/* achivement rarity */
+._1ckvQc7fc_EgwWKrW6GISW .MGoYUyIslJerluzgnU7z9 {
+  color: var(--ctp-subtext0) !important;
+}
+/* game info tab icons */
+._56rhShUg_Container ._56rhShUg_Icon {
+  filter: var(--ctp-text-filter);
+}
+/* details button text */
+._ss4TzIku_DeckVerifiedInfo ._ss4TzIku_Details {
+  color: var(--ctp-text);
+}
+/* compatablity overlay */
+.DeckVerifiedModalDialogClient .DialogContent,
+.DeckVerifiedModalDialog .DialogContent {
+  background: var(--ctp-mantle) !important;
+}
+/* overlay tabs */
+._1ALZVqWCl2J8DJg4XxemH1>div {
+  color: var(--ctp-subtext0);
+  background-color: var(--ctp-base);
+}
+._1ALZVqWCl2J8DJg4XxemH1 .ActiveTab {
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-text);
+}
+._3c6bxMGW_DialogTitle {
+  color: var(--ctp-text);
+}
+._3c6bxMGW_CompatibilityDetailsRow {
+  color: var(--ctp-text);
+}
+._1Wu_jj1kk9n3WIoga3RL_J {
+  color: var(--ctp-subtext0);
+}
+.mJGYScROtrnXBuQ-LU507 ._2XeA02URQukjyKp0fh__XL {
+  color: var(--ctp-blue);
+}
+._2mwbdnqm9Lk1-Bzs8FIdCU {
+  background-color: var(--ctp-surface0);
+}
+/* demo stuff */
+.xYbDdgox9mzrraWWYN3_- {
+  background: radial-gradient(100% 80% at 64% 95%, color-mix(in oklab, var(--ctp-surface0) 30%, transparent) 0%, color-mix(in oklab, var(--ctp-surface2) 50%, transparent) 40%, color-mix(in oklab, var(--ctp-surface0) 30%, transparent) 100%);
+}
+.xYbDdgox9mzrraWWYN3_- ._1AazHUNJbyL5SIWE5jC4Tz ._2rPfS5ipeg-YiBbwGz1Uzb {
+  color: var(--ctp-text);
+}
+._3EXklzsbt_QeypOM4_vp1K {
+  background: var(--ctp-green);
+  color: var(--ctp-base);
+}
+
+/* protondb */
+.protondb-decky-indicator {
+  border-radius: 3px;
+  color: var(--ctp-base) !important;
+}
+.protondb-decky-indicator-gold {
+  background: var(--ctp-yellow) !important;
+}
+.protondb-decky-indicator-borked {
+  background: var(--ctp-red) !important;
+}
+/* ugly ass button */
+._5e2yDGSd_ScrollToTopButton div {
+  display: none;
+}
+/* vr badge */
+.lKkF8MY2dBQlRkaHwjbqW {
+  background-color: var(--ctp-peach);
+}
+._2tCNvxerDW3kH9lXAFl0NK {
+  color: var(--ctp-base);
+}
+._1t7927CfvHZSxoXBLDiDaR {
+  background: rgba(var(--ctp-surface0-rgb), 0.8);
+  text-shadow: none;
+  color: var(--ctp-text);
+  opacity: 1;
+}

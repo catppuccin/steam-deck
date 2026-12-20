@@ -1,0 +1,160 @@
+/*
+FRIENDS & CHAT
+all of the social features go in this file. DON'T PUT STUFF FOR THE CHAT WINDOW IN qam.css PUT IT HERE!!!
+*/
+
+/* Get rid of glow */
+.SteamDeckChats.gpfocuswithin .chattabs_ChatTab_1WfqA,
+.SteamDeckChats.gpfocuswithin ._2XZq-_f6npaQdAgeRzKIkz {
+  box-shadow: none;
+}
+/* Sidebar top focused */
+.GamepadMode.friendlist.gpfocuswithin .FriendsListSteamDeckTopSection {
+  background: var(--ctp-base);
+}
+.GamepadMode.friendlist {
+  background-color: var(--ctp-base);
+  background: var(--ctp-base);
+}
+.GamepadMode.friendlist.gpfocuswithin {
+  background-color: var(--ctp-base);
+  background: var(--ctp-base);
+}
+.multiChatDialog.GamepadMode,
+.GamepadMode .multiChatDialog {
+  background: var(--ctp-base);
+}
+.multiChatDialog.GamepadMode.gpfocuswithin,
+.GamepadMode .multiChatDialog.gpfocuswithin {
+  background-color: var(--ctp-base);
+  background: var(--ctp-base);
+}
+/* header text */
+.GamepadMode.friendlist .TabPanelHeader {
+  color: var(--ctp-text);
+}
+/* bumper glyphs */
+._zwJA6Drf_TabBumper.GamepadMode svg path:first-of-type, .GamepadMode ._zwJA6Drf_TabBumper svg path:first-of-type {
+  stroke: var(--ctp-subtext0);
+}
+._zwJA6Drf_TabBumper.GamepadMode svg path, .GamepadMode ._zwJA6Drf_TabBumper svg path {
+  fill: var(--ctp-subtext0);
+}
+/* sidebar seperators */
+.FriendsListContent .friendlistListContainer .friendGroup.onlineFriends.GamepadMode, .GamepadMode .FriendsListContent .friendlistListContainer .friendGroup.onlineFriends,
+.FriendsListContent .friendlistListContainer .friendGroup.offlineFriends.GamepadMode, .GamepadMode .FriendsListContent .friendlistListContainer .friendGroup.offlineFriends {
+  border-top: 1px solid var(--ctp-overlay0);
+}
+/* AZ arrow */
+.groupHeaderContainer.gpfocuswithin .SortByRecent.GamepadMode, .GamepadMode .groupHeaderContainer.gpfocuswithin .SortByRecent {
+  background-color: var(--ctp-surface0) !important;
+}
+/* chatlist empty */
+.ChatRoomList .ChatRoomList_Empty {
+  color: var(--ctp-subtext0);
+}
+/* offline text */
+.friend.offline {
+  color: var(--ctp-subtext0);
+}
+/* VR badge */
+.GamepadMode ._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_VRIcon path {
+  fill: var(--ctp-green);
+}
+/* disabling text shadow */
+.friend.gpfocus .labelHolder.GamepadMode ._4ZxDBJu4_playerName, .friend.gpfocus .labelHolder.GamepadMode ._4ZxDBJu4_richPresenceLabel, .GamepadMode .friend.gpfocus .labelHolder ._4ZxDBJu4_playerName, .GamepadMode .friend.gpfocus .labelHolder ._4ZxDBJu4_richPresenceLabel, .favoriteElement.gpfocus .labelHolder.GamepadMode ._4ZxDBJu4_playerName, .favoriteElement.gpfocus .labelHolder.GamepadMode ._4ZxDBJu4_richPresenceLabel, .GamepadMode .favoriteElement.gpfocus .labelHolder ._4ZxDBJu4_playerName, .GamepadMode .favoriteElement.gpfocus .labelHolder ._4ZxDBJu4_richPresenceLabel,
+.friend.gpfocus .labelHolder.GamepadMode.offline ._4ZxDBJu4_richPresenceLabel, .GamepadMode .friend.gpfocus .labelHolder.offline ._4ZxDBJu4_richPresenceLabel, .favoriteElement.gpfocus .labelHolder.GamepadMode.offline ._4ZxDBJu4_richPresenceLabel, .GamepadMode .favoriteElement.gpfocus .labelHolder.offline ._4ZxDBJu4_richPresenceLabel,
+.friend.gpfocus .labelHolder.GamepadMode.ingame.awayOrSnooze ._4ZxDBJu4_playerName, .friend.gpfocus .labelHolder.GamepadMode.ingame ._4ZxDBJu4_richPresenceLabel, .GamepadMode .friend.gpfocus .labelHolder.ingame.awayOrSnooze ._4ZxDBJu4_playerName, .GamepadMode .friend.gpfocus .labelHolder.ingame ._4ZxDBJu4_richPresenceLabel, .favoriteElement.gpfocus .labelHolder.GamepadMode.ingame.awayOrSnooze ._4ZxDBJu4_playerName, .favoriteElement.gpfocus .labelHolder.GamepadMode.ingame ._4ZxDBJu4_richPresenceLabel, .GamepadMode .favoriteElement.gpfocus .labelHolder.ingame.awayOrSnooze ._4ZxDBJu4_playerName, .GamepadMode .favoriteElement.gpfocus .labelHolder.ingame ._4ZxDBJu4_richPresenceLabel,
+.friend.gpfocus .labelHolder.GamepadMode.online.awayOrSnooze ._4ZxDBJu4_playerName, .friend.gpfocus .labelHolder.GamepadMode.online.awayOrSnooze ._4ZxDBJu4_richPresenceLabel, .GamepadMode .friend.gpfocus .labelHolder.online.awayOrSnooze ._4ZxDBJu4_playerName, .GamepadMode .friend.gpfocus .labelHolder.online.awayOrSnooze ._4ZxDBJu4_richPresenceLabel, .favoriteElement.gpfocus .labelHolder.GamepadMode.online.awayOrSnooze ._4ZxDBJu4_playerName, .favoriteElement.gpfocus .labelHolder.GamepadMode.online.awayOrSnooze ._4ZxDBJu4_richPresenceLabel, .GamepadMode .favoriteElement.gpfocus .labelHolder.online.awayOrSnooze ._4ZxDBJu4_playerName, .GamepadMode .favoriteElement.gpfocus .labelHolder.online.awayOrSnooze ._4ZxDBJu4_richPresenceLabel {
+  text-shadow: none;
+}
+/* dms page conversation hover */
+._NZBsZ0h6_RecentChatsList ._NZBsZ0h6_RecentChatElement.gpfocus {
+  animation-name: none;
+  background: var(--ctp-surface0);
+}
+/* dms page last seen text */
+._NZBsZ0h6_RecentChatsList ._NZBsZ0h6_RecentChatElement ._NZBsZ0h6_Time {
+  color: var(--ctp-subtext0);
+}
+._zwJA6Drf_LastMessage.GamepadMode, .GamepadMode ._zwJA6Drf_LastMessage {
+  color: var(--ctp-subtext0);
+}
+/* dms textbox */
+.chatWindow .chatEntry>*:not(.chatUploadContainer).GamepadMode, .GamepadMode .chatWindow .chatEntry>*:not(.chatUploadContainer) {
+  background-color: var(--ctp-surface0);
+  box-shadow: none;
+}
+/* dms sidebar icons */
+.RightSideButtonContainer .AddFriendButton, .RightSideButtonContainer .oneOnOneVoiceChatButton, .RightSideButtonContainer .inviteAnotherFriendButton {
+  color: var(--ctp-subtext0);
+}
+.GamepadMode .friendsui-container .SVGIcon_TextRoom, .GamepadMode .friendsui-container .SVGIcon_Button.SVGIcon_VoiceRoom {
+  color: var(--ctp-subtext0);
+}
+/* dms sidebar icon background */
+.SteamDeckChats.gpfocuswithin .RightSideButtonContainer .oneOnOneVoiceChatButton {
+  background-color: var(--ctp-surface0);
+}
+/* dms sidebar icon background focused */
+.SteamDeckChats.gpfocuswithin .RightSideButtonContainer .oneOnOneVoiceChatButton.gpfocus,
+.SteamDeckChats.gpfocuswithin .RightSideButtonContainer .AddFriendButton.gpfocus, .SteamDeckChats.gpfocuswithin .RightSideButtonContainer .inviteAnotherFriendButton.gpfocus{
+  animation-name: none;
+  background-color: var(--ctp-accent-color)
+}
+.SteamDeckChats.gpfocuswithin .RightSideButtonContainer .oneOnOneVoiceChatButton.gpfocus svg,
+.SteamDeckChats.gpfocuswithin .RightSideButtonContainer .AddFriendButton.gpfocus svg, .SteamDeckChats.gpfocuswithin .RightSideButtonContainer .inviteAnotherFriendButton.gpfocus svg{
+  filter: var(--ctp-base-filter);
+}
+/* dms voice call text */
+.msg.voiceChannelInvite {
+  color: var(--ctp-sapphire);
+}
+/* dms icon unreads indicator */
+._zwJA6Drf_RecentChatIcon ._zwJA6Drf_UnreadAlert.GamepadMode, .GamepadMode ._zwJA6Drf_RecentChatIcon ._zwJA6Drf_UnreadAlert {
+  background: var(--ctp-yellow);
+  box-shadow: none;
+}
+/* dms sender name */
+._QAqcmVtZ_SpeakerName_Online.GamepadMode, .GamepadMode ._QAqcmVtZ_SpeakerName_Online {
+  color: var(--ctp-blue);
+}
+/* secondary unread indicator */
+._yZSaO9As_UnreadGlow {
+  background: none;
+}
+._yZSaO9As_UnreadCircle {
+  background-color: var(--ctp-yellow);
+}
+/* Add a friend background */
+._26jUFFxA_InvitesList {
+  background-color: var(--ctp-base);
+}
+/* Friend code text */
+._26jUFFxA_FriendCodeSection ._26jUFFxA_Code {
+  color: var(--ctp-green);
+}
+/* friend code background */
+._26jUFFxA_FriendCodeSection ._26jUFFxA_FriendCode {
+  background-color: var(--ctp-surface0);
+}
+/* your friend code text */
+._26jUFFxA_FriendCodeSection ._26jUFFxA_Caption {
+  color: var(--ctp-subtext1);
+}
+/* add a friend text */
+._26jUFFxA_AddFriendSection ._26jUFFxA_Title {
+  color: var(--ctp-text);
+}
+/* enter friend code subtext */
+._26jUFFxA_AddFriendSection ._26jUFFxA_Description {
+  color: var(--ctp-subtext1);
+}
+/* share menu */
+.BasicUI ._Dv9iNtff_ShareSheet ._Dv9iNtff_ChatDivider {
+  background-color: var(--ctp-overlay0);
+}
+.BasicUI ._Dv9iNtff_ShareSheet ._Dv9iNtff_ContainerGamepad {
+  background: var(--ctp-base);
+  color: var(--ctp-text);
+}

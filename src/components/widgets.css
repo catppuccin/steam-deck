@@ -1,0 +1,131 @@
+/*
+UI WIDGETS
+buttons, sliders, heavily reused things like capsule art, etc
+*/
+
+/* I haven't sorted the stuff from settings.css into this yet */
+
+/* volume overlay */
+._4u8F8i3C_VolumePopin {
+  background: var(--ctp-crust);
+}
+
+/* full screen loading animation */
+._3sa1NXudhvcc1U7HrlLdNQ img._39-WTtOSEPJqAEjOcNGE3j {
+  filter: var(--ctp-text-filter);
+}
+.loadingthrobber_Container_3sa1N.loadingthrobber_PreloadThrobber_1-epa,
+.loadingthrobber_Container_3sa1N.loadingthrobber_ContainerBackground_2ngG3 {
+  background: var(--ctp-base) !important;
+}
+._3rAIymq-pEYFB9bIdm-Aoz {
+  color: var(--ctp-text) !important;
+}
+
+/*
+CONTEXT MENUS
+*/
+
+/* background */
+._Bg3uEpqC_contextMenuItem {
+  background-color: var(--ctp-base);
+  color: var(--ctp-text);
+}
+/* drop shadow */
+.oZw50c4oJ6-r0HP8UWv25 {
+  filter: drop-shadow(0px 0px 8px rgba(var(--ctp-crust-rgb), 0.6));
+}
+/* play */
+._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused._Bg3uEpqC_Positive, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Stream, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Connect, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused._Zo4CIgjo_Launch, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.PlayMusic, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Play, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Resume, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.BorrowApp {
+  background: var(--ctp-green);
+  color: var(--ctp-base);
+}
+/* install */
+._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused._Bg3uEpqC_Emphasis, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Download, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Update, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.PreLoad, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Install, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Pause {
+  background: var(--ctp-blue);
+  color: var(--ctp-base);
+}
+/* normal */
+._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused {
+  background: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+/* hovered icons */
+._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused._Bg3uEpqC_Positive svg, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Stream svg, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Connect svg, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused._Zo4CIgjo_Launch svg, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.PlayMusic svg, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Play svg, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Resume svg, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.BorrowApp svg,
+._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused._Bg3uEpqC_Emphasis svg, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Download svg, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Update svg, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.PreLoad svg, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Install svg, ._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Pause svg {
+  color: var(--ctp-base);
+}
+._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL svg {
+  filter: var(--ctp-base-filter);
+}
+/* compatabilty warnings */
+._3c6bxMGW_CompatibilityDetailRatingSummary ._3c6bxMGW_Playable {
+  color: var(--ctp-peach);
+}
+/* install menu text */
+._mm3TNqIS_FolderSelector ._mm3TNqIS_Header {
+  color: var(--ctp-subtext1);
+}
+/* install menu focus */
+._mm3TNqIS_FolderOption._mm3TNqIS_Active.gpfocus {
+  background: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+._mm3TNqIS_FolderOption._mm3TNqIS_Focused {
+  background: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+/* install menu unfoused */
+._mm3TNqIS_FolderOption {
+  background: var(--ctp-surface0);
+  color: var(--ctp-text)
+}
+._mm3TNqIS_FolderOption._mm3TNqIS_Active {
+  background: var(--ctp-surface1);
+  color: var(--ctp-text);
+}
+/* local transfer message */
+.WonjNtnAq8aOefGl_x2v4 {
+  color: var(--ctp-peach);
+}
+.WonjNtnAq8aOefGl_x2v4 span span {
+  color: var(--ctp-text) !important;
+}
+/* seperator */
+#MainNavMenu-Rest .ixiWPQKqTMxnq43WgT3vj {
+background: transparent;
+}
+/* Game Context Menu (older) */
+._Bg3uEpqC_BasicContextMenuHeader {
+  color: var(--ctp-text);
+}
+._Bg3uEpqC_contextMenuItem.Stream,
+._Bg3uEpqC_contextMenuItem.Connect,
+._Bg3uEpqC_contextMenuItem._Zo4CIgjo_Launch,
+._Bg3uEpqC_contextMenuItem.PlayMusic,
+._Bg3uEpqC_contextMenuItem.Play,
+._Bg3uEpqC_contextMenuItem.Resume,
+._Bg3uEpqC_contextMenuItem.BorrowApp,
+._Bg3uEpqC_contextMenuItem.Download,
+._Bg3uEpqC_contextMenuItem.Update,
+._Bg3uEpqC_contextMenuItem.PreLoad,
+._Bg3uEpqC_contextMenuItem.Install,
+._Bg3uEpqC_contextMenuItem.Pause,
+._Bg3uEpqC_contextMenuItem.Stop,
+._Bg3uEpqC_contextMenuItem._OOy9OAIj_moderation_cancel {
+  color: var(--ctp-text);
+  background-color: var(--ctp-base);
+}
+._Bg3uEpqC_contextMenuItem._Bg3uEpqC_SubMenu .SVGIcon_DownArrowContextMenu {
+  fill: var(--ctp-text);
+}
+._Bg3uEpqC_contextMenuItem._Bg3uEpqC_SubMenu.gpfocuswithin .SVGIcon_DownArrowContextMenu {
+  fill: var(--ctp-base);
+}
+._Bg3uEpqC_contextMenuItem._Bg3uEpqC_SubMenu._Bg3uEpqC_active {
+  background-color: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+[id^="ModalDialogOverlay_Modal_"] > div > div.BasicUIContextMenu._Bg3uEpqC_BasicContextMenuModal > div._Bg3uEpqC_BasicContextMenuContainer.Panel.Focusable.gpfocuswithin > div:nth-child(1) > div._Bg3uEpqC_SubMenu._Bg3uEpqC_active._Bg3uEpqC_contextMenuItem.contextMenuItem.Panel.Focusable > div._Bg3uEpqC_Arrow > svg {
+  fill: var(--ctp-base) !important;
+}

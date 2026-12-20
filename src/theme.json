@@ -6,12 +6,92 @@
 	"version": "v1.1.3",
 	"manifest_version": 9,
 	"inject": {
-		"shared.css": [
+		"components/decky.css": [
 			"SP",
 			"MainMenu",
 			"QuickAccess"
 		],
-		"svg.css": [
+		"components/downloads.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/friends.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/gameview.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/home.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/input.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/library.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/lockscreen.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/media.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/news.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/panel.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/qam.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/search.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/settings.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/shared.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/steam.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/svg.css": [
+			"SP",
+			"MainMenu",
+			"QuickAccess"
+		],
+		"components/widgets.css": [
 			"SP",
 			"MainMenu",
 			"QuickAccess"

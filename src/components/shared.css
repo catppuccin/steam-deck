@@ -1,0 +1,1032 @@
+/*
+OTHER
+outdated, unlabled or unsorted css.
+this should be deleted asap
+*/
+
+
+
+/* user profile button highlight */
+button.TEWmsM70ZLEOxLAjDMpcv._2rd6kyE9QIMeIPPOJ19fOq ._3wadwgMy2-9k8uOKh3iSdT,
+button.TEWmsM70ZLEOxLAjDMpcv._2rd6kyE9QIMeIPPOJ19fOq svg,
+button.TEWmsM70ZLEOxLAjDMpcv._2rd6kyE9QIMeIPPOJ19fOq ._3Wb9yDmYPUJksCr7HmaT9H {
+  color: var(--ctp-base);
+}
+
+/* Navigation */
+._22Zq8BkS_Menu {
+  background: var(--ctp-base);
+}
+._22Zq8BkS_Item ._22Zq8BkS_ActiveDot {
+  background: var(--ctp-accent-color);
+}
+._22Zq8BkS_Item.gpfocus,
+._22Zq8BkS_Item._22Zq8BkS_Active:focus {
+  background: var(--ctp-surface0) !important;
+}
+._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused._Bg3uEpqC_Destructive,
+._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused.Stop,
+._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Focused._OOy9OAIj_moderation_cancel {
+  background: var(--ctp-red);
+  color: var(--ctp-base);
+}
+._EifR99lo_FieldLabel {
+  color: var(--ctp-text);
+}
+._EifR99lo_FieldDescription {
+  color: var(--ctp-subtext1);
+}
+.basiccontextmenu_contextMenuItem_3PqLg {
+  background: var(--ctp-mantle);
+}
+.basiccontextmenu_contextMenuItem_3PqLg.basiccontextmenu_Focused_3t3Zg {
+  background: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+
+/* Search */
+._ztqcVOAa_GamepadSearch {
+  background: var(--ctp-base);
+}
+._ztqcVOAa_ResultTemplate.gpfocuswithin ._ztqcVOAa_ResultTemplateDescriptionRow ._ztqcVOAa_Description {
+  color: var(--ctp-text);
+}
+._ztqcVOAa_ResultTemplate.gpfocuswithin ._ztqcVOAa_ResultTemplateDescriptionRow ._ztqcVOAa_Icon {
+  color: var(--ctp-text);
+}
+._ztqcVOAa_ResultTemplateDescriptionRow ._ztqcVOAa_Description {
+  color: var(--ctp-text);
+}
+._ztqcVOAa_ResultTemplateDescriptionRow ._ztqcVOAa_Icon {
+  color: var(--ctp-text);
+}
+._ztqcVOAa_NoResultsFound {
+  color: var(--ctp-text);
+}
+._2AspdzRb6jdNiu9dLgTm5Q.gpfocuswithin ._3K3BxF9C7wIjPeECKwAMFj {
+  box-shadow: 0px 12px 16px 0px rgba(var(--ctp-crust-rgb), .32);
+}
+/* Media upload */
+._EifR99lo_ModalPosition > ._EifR99lo_GamepadDialogContent {
+  background: var(--ctp-base);
+}
+
+
+._EifR99lo_ToggleRail::before {
+  background: var(--ctp-accent-color);
+}
+._WRdNzaB6_ActionButtonLegend ._WRdNzaB6_ActionButtonLabel {
+  color: var(--ctp-text);
+}
+
+/* System Update Fix (hard to test for obvious reasons) */
+._9fJg6nf6_UpdaterFieldStatusApplying ._9fJg6nf6_TextContainer ._9fJg6nf6_TimeRemaining {
+  color: var(--ctp-subtext1) !important;
+}
+._9fJg6nf6_UpdaterFieldStatusApplying ._9fJg6nf6_TextContainer ._9fJg6nf6_ApplyingText {
+  color: var(--ctp-accent-color) !important;
+}
+
+/* Gyro Menu */
+._CApAeqlm_GyroBarField ._CApAeqlm_ProgressBar ._CApAeqlm_Percent {
+  background-color: var(--ctp-accent-color);
+}
+._CApAeqlm_GyroBarField ._CApAeqlm_ProgressBar {
+  background-color: var(--ctp-mantle);
+}
+._CApAeqlm_GyroBarField ._CApAeqlm_LabelText {
+  color: var(--ctp-subtext1);
+}
+._CApAeqlm_AxisIcon > svg > path {
+  fill: var(--ctp-subtext1);
+}
+._CApAeqlm_GyroRotationAxisIcon ._CApAeqlm_RotateChilden {
+  color: var(--ctp-subtext1);    
+}
+
+/* Move Content Window */
+._EifR99lo_ModalPosition>._EifR99lo_GamepadDialogContent {
+  border-color: transparent;
+}
+#ModalDialogOverlay_Modal_31 > div > div._EifR99lo_GamepadDialogContent.DialogContent._DialogLayout.GenericConfirmDialog.Panel.Focusable.gpfocuswithin > div > form > div > div.DialogBody > div > div._EifR99lo_Field._EifR99lo_WithChildrenBelow._EifR99lo_VerticalAlignCenter._EifR99lo_InlineWrapShiftsChildrenBelow._EifR99lo_WithBottomSeparatorStandard._EifR99lo_ChildrenWidthFixed._EifR99lo_ExtraPaddingOnChildrenBelow._EifR99lo_StandardPadding._EifR99lo_HighlightOnFocus.Panel.Focusable.gpfocuswithin {
+  background-color: var(--ctp-base) !important;
+}
+._eLx4bHza_DialogBodyText {
+  color: var(--ctp-subtext0);
+}
+
+/* Device Test Menu */
+._FT00akE7_Row {
+  border-top: 1px solid var(--ctp-surface0);
+  background-color: var(--ctp-base);
+}
+._FT00akE7_ControllerName, ._FT00akE7_TestStepLabel, .searchbar_SearchContainer_161Tj {
+  color: var(--ctp-text);
+}
+
+/* Controller Settings Menu */
+#modeid-7-input-unknown\ EControllerModeInput\ \(\ 57\ \)-binding-0,
+#modeid-7-input-unknown\ EControllerModeInput\ \(\ 58\ \)-binding-0,
+#modeid-7-input-unknown\ EControllerModeInput\ \(\ 55\ \)-binding-0,
+#modeid-7-input-unknown\ EControllerModeInput\ \(\ 56\ \)-binding-0,
+#modeid-16-input-unknown\ EControllerModeInput\ \(\ 57\ \)-binding-0,
+#modeid-16-input-unknown\ EControllerModeInput\ \(\ 58\ \)-binding-0,
+#modeid-16-input-unknown\ EControllerModeInput\ \(\ 55\ \)-binding-0,
+#modeid-16-input-unknown\ EControllerModeInput\ \(\ 56\ \)-binding-0 {
+  background-color: var(--ctp-base) !important;
+}
+._Zg58p7Ea_EditableValue, ._Zg58p7Ea_FakeEditableValue {
+  background: none;
+  color: var(--ctp-subtext1);
+}
+._PSZey2wn_TopSectionHeader, ._PSZey2wn_QuickSettingsHeader {
+  color: var(--ctp-text);
+}
+._PSZey2wn_CommunityConfigsCallout {
+  background: none;
+  border-bottom: 1px solid var(--ctp-surface0);
+}
+._PSZey2wn_CommunityConfigsCallout ._PSZey2wn_Description ._PSZey2wn_SubTitle, .gpfocus ._PSZey2wn_CommunityConfigCalloutContainer ._PSZey2wn_CommunityConfigCalloutPresent {
+  color: var(--ctp-subtext1);
+}
+._puuzZTTC_DropDownLabelTextColumn > ._puuzZTTC_DropDownLabelUpperDescription {
+  color: var(--ctp-accent-color);
+}
+.DialogHeader {
+  color: var(--ctp-text);
+}
+._RY1VfH6B_DialogBody {
+  color: var(--ctp-subtext0);
+}
+._RY1VfH6B_Highlight {
+  color: var(--ctp-subtext1);
+}
+._AzDiZeFS_PageIndicator._AzDiZeFS_Active {
+  background-color: var(--ctp-accent-color);
+}
+._AzDiZeFS_PageIndicator, ._RY1VfH6B_SectionSeparator {
+  background-color: var(--ctp-surface1);
+}
+._RY1VfH6B_ControlLabel {
+  background-color: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+
+/* Layout Menu */
+._tSXd7x61_OuterColumn h1 {
+  color: var(--ctp-text);
+}
+._tSXd7x61_OuterColumn p {
+  color: var(--ctp-subtext0);
+}
+._tSXd7x61_ConfigurationButton._tSXd7x61_Recommended,
+._tSXd7x61_ConfigurationButton {
+  background: var(--ctp-base);
+  border-top: 1px solid var(--ctp-surface0);
+  border-bottom: 1px solid var(--ctp-surface0);
+}
+._tSXd7x61_ConfigurationButton._tSXd7x61_Recommended {
+  border-left-color: var(--ctp-accent-color);
+}
+._tSXd7x61_ConfigurationButton, ._tSXd7x61_Title {
+  color: var(--ctp-subtext1);
+}
+._tSXd7x61_ConfigurationButton._tSXd7x61_Recommended.gpfocus,
+._tSXd7x61_ConfigurationButton.gpfocus {
+  background: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+._tSXd7x61_ConfigurationButton {
+  background: none;
+}
+._tSXd7x61_InfoSection,
+._tSXd7x61_Author,
+._tSXd7x61_Description {
+  color: var(--ctp-subtext0);
+}
+
+/* Quick Access Fix */
+._2zh9IsDz_Container._2zh9IsDz_Open {
+  color: var(--ctp-subtext0);
+}
+._KzYECfNk_StandardTemplateContainer.gpfocus,
+._KzYECfNk_StandardTemplate.gpfocus, ._KzYECfNk_PinnedTemplate.gpfocus {
+    background-color: var(--ctp-surface0) !important;
+}
+._KzYECfNk_PinnedTemplate ._KzYECfNk_PinnedBody {
+    color: var(--ctp-text);
+}
+._SWDqX6oh_Timestamp, ._SWDqX6oh_TimestampDesktop {
+    color: var(--ctp-subtext0)
+}
+#QuickAccess-Menu .GamepadMode.friendlist .TabPanelHeader {
+  color: var(--ctp-text);
+}
+.GamepadMode.friendlist .FriendsListTab {
+  color: var(--ctp-overlay0);
+}
+.GamepadMode.friendlist .FriendsListTab.Active {
+  color: var(--ctp-accent-color);
+}
+.friendslist_TabBumper_3Jr0A.GamepadMode svg path:first-of-type, 
+.GamepadMode .friendslist_TabBumper_3Jr0A svg path:first-of-type,
+.friendslist_TabBumper_3Jr0A.GamepadMode svg path, 
+.GamepadMode .friendslist_TabBumper_3Jr0A svg path {
+  stroke: var(--ctp-overlay0);
+}
+.friend.gpfocus .labelHolder.GamepadMode.ingame.awayOrSnooze ._4ZxDBJu4_playerName, .friend.gpfocus .labelHolder.GamepadMode.ingame ._4ZxDBJu4_richPresenceLabel, .GamepadMode .friend.gpfocus .labelHolder.ingame.awayOrSnooze ._4ZxDBJu4_playerName, .GamepadMode .friend.gpfocus .labelHolder.ingame ._4ZxDBJu4_richPresenceLabel, .favoriteElement.gpfocus .labelHolder.GamepadMode.ingame.awayOrSnooze ._4ZxDBJu4_playerName, .favoriteElement.gpfocus .labelHolder.GamepadMode.ingame ._4ZxDBJu4_richPresenceLabel, .GamepadMode .favoriteElement.gpfocus .labelHolder.ingame.awayOrSnooze ._4ZxDBJu4_playerName, .GamepadMode .favoriteElement.gpfocus .labelHolder.ingame ._4ZxDBJu4_richPresenceLabel {
+  color: var(--ctp-green);
+}
+.GamepadMode.friendlist .FriendsListTab.gpfocus { /* This one is a big maybe*/
+  color: var(--ctp-accent-color);
+  background-color: var(--ctp-surface1);
+  border-radius: 10%;
+}
+.recentChatsGroup .friendGroup .groupName, 
+.friendGroup.taggedGroup .groupName, 
+.friendGroup.gameGroup .groupName,
+.FriendsListContent .friendlistListContainer .friendGroup.onlineFriends .groupName, 
+.FriendsListContent .friendlistListContainer .friendGroup.offlineFriends .groupName,
+.GamepadMode .friendGroup.onlineFriends .groupName .groupCount {
+  color: var(--ctp-subtext1);
+}
+.GamepadMode.friendlist .TabPanelHeader .NewChatGroupButton, 
+.GamepadMode.friendlist .TabPanelHeader .AddFriendButton, 
+.GamepadMode.friendlist .TabPanelHeader .FriendsInvitesButton {
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-overlay0);
+}
+.ChatRoomListGroupItem .groupNameStatusContainer .chatRoomName {
+  color: var(--ctp-subtext1);
+}
+.offline ._4ZxDBJu4_richPresenceLabel, 
+.offline ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a, 
+.offline ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:hover, 
+.offline ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:active, 
+.offline ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:visited {
+    color: var(--ctp-overlay0);
+}
+.offline ._4ZxDBJu4_playerName.GamepadMode, 
+.GamepadMode .offline ._4ZxDBJu4_playerName {
+    color: var(--ctp-subtext0);
+}
+._2zh9IsDz_Tab._2zh9IsDz_Selected.gpfocus, 
+._2zh9IsDz_Tab._2zh9IsDz_Selected {
+  background-color: var(--ctp-accent-color) !important;
+  color: var(--ctp-base);
+}
+.gpfocus ._2zh9IsDz_Tab, 
+._2zh9IsDz_Tab.gpfocus {
+  background: var(--ctp-accent-color) !important;
+  color: var(--ctp-base);
+}
+.groupName.Panel.Focusable.gpfocus.gpfocuswithin {
+  color: var(--ctp-subtext1) !important;
+  background-color: var(--ctp-surface0) !important;
+}
+.friend.ingame.awayOrSnooze._og3AOADP_hoverParent.friendStatusHover.Panel.Focusable.gpfocus.gpfocuswithin {
+  background-color: var(--ctp-surface0);
+}
+._23IDiI-F_FxXotrgpY71r8 {
+  background: var(--ctp-mantle);
+}
+
+/* Whats New Fix */
+._LLGUZIsx_PriceCtn, ._uL3vOzrd_AppName {
+  color: var(--ctp-text);
+  font-weight: 500;
+}
+.BasicUI ._owwS4zpa_StoreSaleDiscountedPriceCtn ._owwS4zpa_StoreSalePriceBox {
+  color: var(--ctp-accent-color);
+}
+.BasicUI ._owwS4zpa_StoreSaleDiscountBox {
+  color: var(--ctp-green);
+}
+.BasicUI ._jZ3E2b5l_StoreCarouselCtn ._jZ3E2b5l_Header, .BasicUI ._bVv4UQq7_MarketingMessages ._bVv4UQq7_Header, .BasicUI ._263GZqVc_RecentlyCompleted ._263GZqVc_Header {
+  color: var(--ctp-text);
+}
+._Kp4Buf0X_GameIconAndName ._Kp4Buf0X_GameName, ._tUxgBulx_ShortDateAndTime {
+  color: var(--ctp-subtext0);
+}
+._tUxgBulx_RightSideTitles {
+  color: var(--ctp-subtext1);
+}
+._tUxgBulx_ActiveEvent ._tUxgBulx_ActiveEventCallOut {
+  background-color: var(--ctp-green);
+}
+._Kp4Buf0X_EventPreviewOuterWrapper._Kp4Buf0X_OuterWrapper:hover ._Kp4Buf0X_EventInfo, .gpfocus ._Kp4Buf0X_EventInfo {
+  background-color: var(--ctp-surface1);
+}
+._263GZqVc_GameIconAndName ._263GZqVc_GameName {
+  color: var(--ctp-text);
+}
+._263GZqVc_DownloadInfo ._263GZqVc_Bytes {
+  color: var(--ctp-subtext1);
+}
+._263GZqVc_DownloadInfo {
+  color: var(--ctp-subtext0);
+}
+
+/* Friends Activity Fix */
+.BasicUI ._7Vn4DG64_FriendsHeader,
+._7Vn4DG64_InGameGame ._7Vn4DG64_Title{
+    color: var(--ctp-text);
+}
+._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_VR path.GamepadMode, 
+.GamepadMode ._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_VR path, 
+._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_MobilePhone path.GamepadMode, 
+.GamepadMode ._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_MobilePhone path, 
+._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_BigPicture path.GamepadMode, 
+.GamepadMode ._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_BigPicture path {
+    fill: var(--ctp-green);
+}
+._og3AOADP_SnoozeContainer.in-game ._og3AOADP_SnoozeZ.GamepadMode, 
+.GamepadMode ._og3AOADP_SnoozeContainer.in-game ._og3AOADP_SnoozeZ {
+    color: var(--ctp-green);
+}
+.BasicUI ._b5AGtz9j_StoreGameCapsule {
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-subtext1);
+}
+._7Vn4DG64_InGameGame ._7Vn4DG64_FriendsPlaying {
+  color: var(--ctp-accent-color);
+}
+._7Vn4DG64_InGameGame ._7Vn4DG64_InLibrary {
+  color: var(--ctp-subtext0);
+}
+._b5AGtz9j_AppActivityDay ._b5AGtz9j_AppActivityDate {
+  color: var(--ctp-subtext1);
+}
+.ingame ._4ZxDBJu4_playerName.GamepadMode, .GamepadMode .ingame ._4ZxDBJu4_playerName {
+  color: var(--ctp-green);
+}
+._7fWhymK6_RatingBar ._7fWhymK6_LikeCount,
+._7fWhymK6_RatingBar ._7fWhymK6_CommentCount, 
+._7fWhymK6_RatingBar ._7fWhymK6_ReactionCount,
+.BasicUI ._7fWhymK6_RatingBar ._7fWhymK6_LikeIcon ._7fWhymK6_RatingIcon, 
+.BasicUI ._7fWhymK6_RatingBar ._7fWhymK6_CommentIcon ._7fWhymK6_RatingIcon, 
+.BasicUI ._7fWhymK6_RatingBar ._7fWhymK6_ReactionIcon ._7fWhymK6_RatingIcon,
+.BasicUI ._7fWhymK6_RatingBar ._7fWhymK6_LikeButton._7fWhymK6_CanClick ._7fWhymK6_LikeIcon,
+.BasicUI ._7fWhymK6_RatingBar ._7fWhymK6_CommentButton._7fWhymK6_CanClick ._7fWhymK6_LikeIcon,
+.BasicUI ._7fWhymK6_RatingBar ._7fWhymK6_Reactions._7fWhymK6_CanClick ._7fWhymK6_LikeIcon {
+  color: var(--ctp-subtext0);
+}
+
+/* Recommended Menu Fix */
+._uL3vOzrd_WidgetHeaderText,
+.BasicUI ._1ucl6VOW_PlayNextCarouselTitle {
+  color: var(--ctp-text);
+}
+._uL3vOzrd_DiscoveryQueueWidgetCtn ._uL3vOzrd_WidgetHeaderCtn ._uL3vOzrd_LaunchAction {
+  color: var(--ctp-subtext1);
+}
+._1ucl6VOW_PlayNextCarouselSubHeading {
+  color: var(--ctp-subtext0);
+}
+._uL3vOzrd_DiscoveryQueueWidgetCtn ._uL3vOzrd_WidgetHeaderCtn {
+  background: linear-gradient(90deg, var(--ctp-surface0) 0%, var(--ctp-surface1) 75%, rgba(64, 121, 153, 0) 100%);
+}
+
+/* Uniform Coloration Fix */
+._gFV3re5o_FriendsPlayingNowBadge._gFV3re5o_InFriendsTab._gFV3re5o_TabSelected {
+  color: var(--ctp-accent-color);
+  background-color: var(--ctp-base) !important;
+}
+._ehWSiALG_HeaderItem.gpfocus, ._ehWSiALG_HeaderItem.gpfocuswithin {
+  background-color: var(--ctp-accent-color);
+}
+._ehWSiALG_HeaderItem._ehWSiALG_BatteryIcon.gpfocuswithin {
+  background-color: var(--ctp-base);
+}
+
+/* Main Menu Fix */
+.BasicUI ._E9TkPRCA_PortraitMessage ._E9TkPRCA_Message, ._tjjBDocm_RecentGamesHeader {
+  color: var(--ctp-text);
+}
+._C1nS6cpP_SubMessage {
+  color:var(--ctp-subtext0);
+}
+._LlewZgR3_URLBar ._LlewZgR3_InputSupportLevel ._LlewZgR3_RequireTouchscreenLabel {
+  color: var(--ctp-accent-color);
+}
+#header > div._t6Cr65ek_HeaderBrowser.Panel.Focusable > div > div._LlewZgR3_InputSupportLevel.Panel.Focusable > svg > g > path:nth-child(2) {
+  fill: var(--ctp-accent-color);
+}
+
+/* Game Properties Title */
+._4hESt2MY_PagedSettingsDialog_Title {
+  color: var(--ctp-subtext1);
+}
+
+/* Greyed out Text and Buttons */
+._EifR99lo_Field._EifR99lo_Disabled ._EifR99lo_FieldLabel,
+._EifR99lo_Toggle._EifR99lo_Disabled ._EifR99lo_ToggleSwitch, 
+._zzZzSSlx_AppProperties .DialogBody ._zzZzSSlx_Title,
+._zzZzSSlx_AppProperties .DialogBody,
+._Bg3uEpqC_contextMenuItem.disabled {
+  color: var(--ctp-subtext0);
+}
+._EifR99lo_Toggle._EifR99lo_Disabled ._EifR99lo_ToggleSwitch {
+  background-color: var(--ctp-overlay1);
+}
+
+/* Checkbox */
+.DialogCheckbox {
+  background-color: var(--ctp-base);
+}
+.DialogCheckbox_Container:hover .DialogCheckbox:not(.Disabled), .DialogCheckbox:hover:not(.Disabled), .DialogCheckbox_Container:focus .DialogCheckbox:not(.Disabled), .DialogCheckbox:focus:not(.Disabled) {
+  background-color: var(--ctp-mantle);
+}
+[id^="svgid_"] > stop {
+  stop-color: var(--ctp-accent-color);
+}
+
+/* General Tab */
+/* Launch options */
+._EifR99lo_BasicTextInput, ._EifR99lo_BasicTextInput:not(.disabled):not(.gpfocus):hover {
+  background-color: var(--ctp-mantle);
+}
+._EifR99lo_BasicTextInput.gpfocus, ._EifR99lo_BasicTextInput.gpfocus:hover {
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-text);
+}
+._zzZzSSlx_AppProperties .DialogBody ._zzZzSSlx_BlueHighlight {
+  color: var(--ctp-accent-color);
+}
+
+/* Compatibility Tab */
+._zzZzSSlx_AppProperties ._zzZzSSlx_Checkbox {
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-text)
+}
+
+/* Updates tab */
+._zzZzSSlx_BuildInfo {
+  color: var(--ctp-subtext1);
+}
+
+/* Beta Tab */
+._zzZzSSlx_BetaLabel {
+  color: var(--ctp-subtext1);
+}
+._zzZzSSlx_AppProperties .DialogBody ._zzZzSSlx_Error {
+  color: var(--ctp-red);
+}
+
+/* DLC Tab */
+._zzZzSSlx_AppProperties .DialogBody ._zzZzSSlx_DlcGrid {
+  border: none;
+  background-color: var(--ctp-base);
+  color: var(--ctp-subtext0);
+}
+._zzZzSSlx_AppProperties .DialogBody ._zzZzSSlx_DlcGrid ._zzZzSSlx_DlcHeader {
+  color: var(--ctp-subtext1);
+  background-color: var(--ctp-mantle);
+  border-bottom: 1px solid var(--ctp-surface0);
+}
+._zzZzSSlx_AppProperties .DialogBody ._zzZzSSlx_DlcGrid ._zzZzSSlx_DlcHeader:hover {
+  color: var(--ctp-base);
+  background-color: var(--ctp-accent-color);
+}
+._zzZzSSlx_AppProperties .DialogBody ._zzZzSSlx_DlcGrid ._zzZzSSlx_DlcHeader ._zzZzSSlx_TriangleDown {
+  border-top-color: var(--ctp-base);
+}
+
+/* Friends Menu Fix */
+.offline ._4ZxDBJu4_richPresenceLabel, 
+.offline ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a, 
+.offline ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:hover, 
+.offline ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:active, 
+.offline ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:visited {
+    color: var(--ctp-overlay0);
+}
+.offline ._4ZxDBJu4_playerName.GamepadMode, 
+.GamepadMode .offline ._4ZxDBJu4_playerName {
+    color: var(--ctp-subtext0);
+}
+
+.friend.ingame.awayOrSnooze._og3AOADP_hoverParent.friendStatusHover.Panel.Focusable.gpfocus.gpfocuswithin {
+    background-color: var(--ctp-surface0) !important;
+}
+
+.friend.online.friendStatusHover.Panel.Focusable.gpfocus.gpfocuswithin,
+.friend.offline.friendStatusHover.Panel.Focusable.gpfocus.gpfocuswithin,
+.friend.ingame._og3AOADP_hoverParent.friendStatusHover.Panel.Focusable.gpfocus.gpfocuswithin,
+.ChatRoomListGroupItem.NoChannels.Panel.Focusable.gpfocus.gpfocuswithin,
+.favoriteElement.Panel.Focusable.gpfocus.gpfocuswithin,
+.friend.offline.recentchatssteamdeck_RecentChatElement_1-Coz.Panel.Focusable.gpfocus.gpfocuswithin {
+    background-color: var(--ctp-surface0) !important;
+}
+._og3AOADP_SnoozeContainer.online ._og3AOADP_SnoozeZ.GamepadMode, .GamepadMode ._og3AOADP_SnoozeContainer.online ._og3AOADP_SnoozeZ {
+    color: var(--ctp-blue);
+}
+.friendGroup.offlineFriends .groupName .groupCount.GamepadMode, .GamepadMode .friendGroup.offlineFriends .groupName .groupCount, .friendGroup.onlineFriends .groupName .groupCount.GamepadMode, .GamepadMode .friendGroup.onlineFriends .groupName .groupCount, .friendGroup .groupName .groupCount.collapsed.GamepadMode, .GamepadMode .friendGroup .groupName .groupCount.collapsed {
+    color: var(--ctp-subtext0);
+}
+.groupHeaderContainer .SortByRecent .SVGIcon_SortBy {
+    stroke: var(--ctp-subtext0);
+}
+.friend.gpfocus .labelHolder.GamepadMode.online.awayOrSnooze ._4ZxDBJu4_playerName, .friend.gpfocus .labelHolder.GamepadMode.online.awayOrSnooze ._4ZxDBJu4_richPresenceLabel, .GamepadMode .friend.gpfocus .labelHolder.online.awayOrSnooze ._4ZxDBJu4_playerName, .GamepadMode .friend.gpfocus .labelHolder.online.awayOrSnooze ._4ZxDBJu4_richPresenceLabel, .favoriteElement.gpfocus .labelHolder.GamepadMode.online.awayOrSnooze ._4ZxDBJu4_playerName, .favoriteElement.gpfocus .labelHolder.GamepadMode.online.awayOrSnooze ._4ZxDBJu4_richPresenceLabel, .GamepadMode .favoriteElement.gpfocus .labelHolder.online.awayOrSnooze ._4ZxDBJu4_playerName, .GamepadMode .favoriteElement.gpfocus .labelHolder.online.awayOrSnooze ._4ZxDBJu4_richPresenceLabel {
+    color: var(--ctp-blue);
+}
+.friend.gpfocus .labelHolder.GamepadMode.offline ._4ZxDBJu4_richPresenceLabel, .GamepadMode .friend.gpfocus .labelHolder.offline ._4ZxDBJu4_richPresenceLabel, .favoriteElement.gpfocus .labelHolder.GamepadMode.offline ._4ZxDBJu4_richPresenceLabel, .GamepadMode .favoriteElement.gpfocus .labelHolder.offline ._4ZxDBJu4_richPresenceLabel {
+    color: var(--ctp-overlay0);
+}
+.ChatRoomGroupAvatar.GamepadMode, .GamepadMode .ChatRoomGroupAvatar, .ChatRoomMultiFriendAvatar.GamepadMode, .GamepadMode .ChatRoomMultiFriendAvatar {
+    border-color: var(--ctp-overlay0);
+}
+.offline ._Q3SodnYB_avatarStatus.GamepadMode, .GamepadMode .offline ._Q3SodnYB_avatarStatus {
+    background-color: var(--ctp-overlay0);
+}
+
+/* Top Navigation Bar Friends */
+.friendslist_TabBumper_3Jr0A.GamepadMode svg path, .GamepadMode .friendslist_TabBumper_3Jr0A svg path {
+  fill: var(--ctp-subtext0);
+}
+._4ZxDBJu4_playerNicknameBracket {
+  color: var(--ctp-subtext0);
+}
+.friendslist_RecentChatIcon_2mQc_ .friendslist_UnreadAlert_1RSzq.GamepadMode, .GamepadMode .friendslist_RecentChatIcon_2mQc_ .friendslist_UnreadAlert_1RSzq,
+.ChatRoomListGroupItem .FriendMessageCount.GamepadMode, .GamepadMode .ChatRoomListGroupItem .FriendMessageCount, .unreadFriend .FriendMessageCount.GamepadMode, .GamepadMode .unreadFriend .FriendMessageCount,
+.unreadchatmessagesheadersteamdeck_Header_NotificationUnreadMention_16uUR {
+  color: var(--ctp-base);
+  background-color: var(--ctp-yellow);
+  box-shadow: none;
+}
+.unreadMessageViolator {
+  color: var(--ctp-base);
+  background: var(--ctp-yellow);
+}
+.recentchatssteamdeck_RecentChatsList_2-4f0 .recentchatssteamdeck_RecentChatElement_1-Coz .recentchatssteamdeck_Time_20ewu {
+  color: var(--ctp-subtext0);
+}
+
+/* Patch Notes Fix */
+._9fJg6nf6_PatchNotes {
+    background-color: var(--ctp-mantle);
+}
+._9fJg6nf6_PatchNotes ._9fJg6nf6_PostedTime {
+    color: var(--ctp-subtext0)
+}
+._9fJg6nf6_PatchNotes ._9fJg6nf6_EventDetailTitle {
+    color: var(--ctp-text);
+}
+._9fJg6nf6_PatchNotes ._9fJg6nf6_EventDetailsBody {
+    color: var(--ctp-subtext1);
+}
+#Main > div > div._z07lj6nf_TopLevelTransitionSwitch > div > div > div > div > div > div > div._4hESt2MY_PagedSettingsDialog_PageListColumn.PageListColumn.Panel.Focusable.gpfocuswithin > div > div._4hESt2MY_PagedSettingsDialog_PageListItem._4hESt2MY_Active.Panel.Focusable.gpfocus.gpfocuswithin > div._4hESt2MY_PageListItem_Icon > svg > path:nth-child(1) {
+    fill: var(--ctp-base);
+}
+
+/* Game Menu */
+.BasicUI ._cuOVbdpY_CloudStatusLabel {
+  color: var(--ctp-subtext1);
+}
+.BasicUI ._wGpIi7EP_Green ._wGpIi7EP_ButtonChild,
+.BasicUI ._wGpIi7EP_Green ._wGpIi7EP_ButtonChild ._wGpIi7EP_ButtonText {
+    color: var(--ctp-text);
+}
+._gFV3re5o_FriendsSectionSubHeading {
+  color: var(--ctp-subtext1);
+}
+#Main > div > div._z07lj6nf_TopLevelTransitionSwitch > div > div > div._5e2yDGSd_Container._9jzUK0EK_Container > div._5e2yDGSd_Body._9jzUK0EK_ScrollContainer._9jzUK0EK_Glassy > div > div.Panel.Focusable.gpfocuswithin > div > div._L3jh3XgZ_AppDetailsRoot.Panel.Focusable.gpfocuswithin > div._L3jh3XgZ_AppDetailsContainer.Panel.Focusable.gpfocuswithin > div > div._awNNWnmm_TabContents.Panel.Focusable > div > div > div > div > div._L3jh3XgZ_AppDetailsContent > div > div._e6Lzgg6v_AppDetailsSection._SWtPeIkJ_ActivityFeedContainer.Panel.Focusable > div._e6Lzgg6v_AppDetailsSectionContainer._e6Lzgg6v_AppDetailsSectionHasLabel.Panel.Focusable > div._e6Lzgg6v_Body._SWtPeIkJ_InnerContainer > div._JR2s0hTp_PostTextEntry._SWtPeIkJ_AddToFeed._SWtPeIkJ_PostTextEntry.Panel.Focusable > textarea {
+  background-color: var(--ctp-surface0);
+}
+#Main > div > div._z07lj6nf_TopLevelTransitionSwitch > div > div > div._5e2yDGSd_Container._9jzUK0EK_Container > div._5e2yDGSd_Body._9jzUK0EK_ScrollContainer._9jzUK0EK_Glassy > div > div.Panel.Focusable.gpfocuswithin > div > div._L3jh3XgZ_AppDetailsRoot.Panel.Focusable.gpfocuswithin > div._L3jh3XgZ_AppDetailsContainer.Panel.Focusable.gpfocuswithin > div > div._awNNWnmm_TabContents.Panel.Focusable > div > div > div > div > div._L3jh3XgZ_AppDetailsContent > div > div._e6Lzgg6v_AppDetailsSection._SWtPeIkJ_ActivityFeedContainer.Panel.Focusable > div._e6Lzgg6v_AppDetailsSectionContainer._e6Lzgg6v_AppDetailsSectionHasLabel.Panel.Focusable > div._e6Lzgg6v_Body._SWtPeIkJ_InnerContainer > div._JR2s0hTp_PostTextEntry._SWtPeIkJ_AddToFeed._SWtPeIkJ_PostTextEntry.Panel.Focusable > textarea:focus {
+  background-color: var(--ctp-surface1);
+  color: var(--ctp-subtext0);
+}
+#Main > div > div._z07lj6nf_TopLevelTransitionSwitch > div > div > div._5e2yDGSd_Container._9jzUK0EK_Container > div._5e2yDGSd_Body._9jzUK0EK_ScrollContainer._9jzUK0EK_Glassy > div > div.Panel.Focusable.gpfocuswithin > div > div._L3jh3XgZ_AppDetailsRoot.Panel.Focusable.gpfocuswithin > div._L3jh3XgZ_AppDetailsContainer.Panel.Focusable.gpfocuswithin > div > div._awNNWnmm_TabContents.Panel.Focusable > div > div > div > div > div._L3jh3XgZ_AppDetailsContent > div > div._e6Lzgg6v_AppDetailsSection._SWtPeIkJ_ActivityFeedContainer.Panel.Focusable > div._e6Lzgg6v_AppDetailsSectionContainer._e6Lzgg6v_AppDetailsSectionHasLabel.Panel.Focusable > div._e6Lzgg6v_Body._SWtPeIkJ_InnerContainer > div._JR2s0hTp_PostTextEntry._SWtPeIkJ_AddToFeed._SWtPeIkJ_PostTextEntry.Panel.Focusable > textarea::placeholder {
+  color: var(--ctp-subtext0);
+}
+._b5AGtz9j_PartnerEventType, ._b5AGtz9j_PartnerEventMediumImage_Title {
+  color: var(--ctp-text);
+}
+._b5AGtz9j_PartnerEventMediumImage_Summary,
+body, body._2LxgdMcpWJRjkxZKbmeEEb {
+  color: var(--ctp-subtext1);
+}
+._b5AGtz9j_PartnerEventTextOnly_Container.Panel.Focusable {
+  background-color: var(--ctp-surface0);
+}
+._b5AGtz9j_PartnerEventTextOnly_Title {
+  color: var(--ctp-subtext1);
+}
+._b5AGtz9j_PartnerEventTextOnly_Icon svg path {
+  fill: var(--ctp-subtext0);
+}
+._b5AGtz9j_PartnerEventLargeImage_Title {
+  color: var(--ctp-text);
+}
+._b5AGtz9j_PartnerEventLargeImage_Summary {
+  color: var(--ctp-subtext1);
+}
+._SWtPeIkJ_ActivityFeedContainer ._SWtPeIkJ_EndofFeed ._SWtPeIkJ_EndText {
+  color: var(--ctp-subtext0);  
+}
+._SWtPeIkJ_ActivityFeedContainer ._SWtPeIkJ_EndofFeed ._SWtPeIkJ_EndRule {
+  background-color: var(--ctp-surface0);
+}
+
+/* Your Stuff */
+._jlAXNOUP_ScreenshotsSection ._jlAXNOUP_NoRecent,
+._jlAXNOUP_ScreenshotsSection ._jlAXNOUP_NoRecent svg {
+  color: var(--ctp-subtext1);
+}
+.BasicUI button.DialogButton._Sov3kVzf_AppDetailsButton._Sov3kVzf_BottomRight:not(.gpfocus) {
+  color: var(--ctp-text);
+}
+._2g5qNdZU_PlayedForTime {
+  color: var(--ctp-subtext0);
+}
+
+/* Community Tab */
+.BasicUI ._iE3ZBm74_AuthorSection {
+  color: var(--ctp-text);
+}
+._iE3ZBm74_ArtItem ._iE3ZBm74_DescriptionRow {
+  color: var(--ctp-text);
+}
+._Kuzj8g1J_ArtworkModalContainer {
+  background-color: var(--ctp-base);
+}
+._Kuzj8g1J_CreatedBy ._Kuzj8g1J_Label {
+  color: var(--ctp-accent-color)
+}
+._Kuzj8g1J_FileDetails ._Kuzj8g1J_Fields ._Kuzj8g1J_IconAndDate ._Kuzj8g1J_Timestamp {
+  color: var(--ctp-text);
+}
+._Kuzj8g1J_ScrollForMore > svg > polyline {
+  stroke: var(--ctp-subtext0);
+}
+._7fWhymK6_ActivityCommentThread {
+  background: none;
+}
+._7fWhymK6_ActivityCommentThread ._7fWhymK6_Comment {
+  color: var(--ctp-subtext0);
+  border-top: 1px solid var(--ctp-surface0);
+}
+._7fWhymK6_ActivityCommentThread ._7fWhymK6_MakeCommentsVisible {
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-subtext1);
+}
+._7fWhymK6_ActivityCommentThread ._7fWhymK6_Comment ._7fWhymK6_CommentHeader ._7fWhymK6_CommentTime {
+  color: var(--ctp-subtext0);
+}
+._Kuzj8g1J_FileDetails ._Kuzj8g1J_Caption {
+  color: var(--ctp-accent-color);
+}
+._b5AGtz9j_PartnerEventTextOnly_Summary {
+  color: var(--ctp-subtext0)
+}
+
+/* Game Info */
+.BasicUI ._ss4TzIku_Container ._ss4TzIku_SectionContainer ._ss4TzIku_GameDescription {
+  color: var(--ctp-text);
+}
+.BasicUI ._SYeeec59_Anchor ._SYeeec59_Link ._SYeeec59_Text,
+._ss4TzIku_DeckVerifiedInfo {
+  color: var(--ctp-text);
+}
+._56rhShUg_Container ._56rhShUg_Label,
+._56rhShUg_Container ._56rhShUg_Icon,
+._ss4TzIku_AssociationList ._ss4TzIku_Label,
+._ss4TzIku_Container ._ss4TzIku_Stats ._ss4TzIku_Release ._ss4TzIku_Label {
+  color: var(--ctp-subtext0);
+}
+._ss4TzIku_AssociationList ._ss4TzIku_Association ._ss4TzIku_Name,
+._ss4TzIku_Container ._ss4TzIku_Stats ._ss4TzIku_Release ._ss4TzIku_Date{
+  color: var(--ctp-text);
+}
+._ss4TzIku_Container {
+  color: var(--ctp-subtext0);
+}
+._wGpIi7EP_ShutdownAppButton {
+  background-color: var(--ctp-surface0);
+}
+._cuOVbdpY_CloudStatusRow.Panel.Focusable > span {
+  color: var(--ctp-subtext1);
+}
+._cuOVbdpY_CloudStatusRow:before, ._cuOVbdpY_CloudStatusRow:after {
+  background-color: var(--ctp-surface0);
+}
+.BasicUI ._wGpIi7EP_ButtonChild ._wGpIi7EP_ButtonText {
+  color: var(--ctp-text);
+}
+.BasicUI ._wGpIi7EP_PlayButton {
+  background-color: var(--ctp-surface0);
+}
+.BasicUI ._cuOVbdpY_MenuButton svg {
+  fill: var(--ctp-subtext1);
+  color: var(--ctp-subtext1);
+}
+
+/* In-Game Menu Fix */
+._xfZ18oWU_NavigationMenuItem ._9fJg6nf6_UpdaterFieldStatusSuccess {
+  background-color: var(--ctp-accent-color);
+}
+._xfZ18oWU_NavigationMenuItem.Panel.Focusable.gpfocus.gpfocuswithin {
+  color: var(--ctp-text) !important;
+}
+._xfZ18oWU_NavigationMenuItem,
+._xfZ18oWU_NavigationMenuItem.mainmenuapprunning_Active_1jG8i{
+  color: var(--ctp-text);
+}
+._zjA7UbA1_ControllerConfiguratorSummary._zjA7UbA1_MainMenu {
+  background-color: var(--ctp-base)
+}
+._xfZ18oWU_NavigationColumn {
+  background: var(--ctp-base);
+  border: none;
+}
+._xfZ18oWU_NavigationColumn:before {
+  background: none;
+  border: none;
+}
+._zjA7UbA1_BottomControlsSections ._zjA7UbA1_ConfigButton {
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-text);
+}
+._zjA7UbA1_BottomControlsSections ._zjA7UbA1_ConfigButton.gpfocus {
+  color: var(--ctp-base);
+  background-color: var(--ctp-accent-color);
+}
+._zjA7UbA1_ControllerInputDisplay {
+  color: var(--ctp-subtext1)
+}
+._zjA7UbA1_TitleLabel {
+  color: var(--ctp-subtext0);
+}
+.gamenotes_NoteEditorArea_3WOF4 {
+  color: var(--ctp-text);
+}
+.gamenotes_EditorInput_3zWun>.ProseMirror {
+  background-color: var(--ctp-surface0);
+}
+._9fJg6nf6_UpdateScreen.mainmenuapprunning_MenuOpen_2xotn.Panel.Focusable.gpfocuswithin {
+  background-color: var(--ctp-base);
+}
+
+/* Game Review Fix */
+._b5AGtz9j_ReviewDescriptionRecommended,
+._e6Lzgg6v_Highlight,
+._2g5qNdZU_CommentsGroup ._2g5qNdZU_CommentsContainer ._2g5qNdZU_CommentCount {
+    color: var(--ctp-text)
+}
+._b5AGtz9j_PlayedForTime {
+    color: var(--ctp-subtext0)
+}
+._b5AGtz9j_ReviewText,
+._2g5qNdZU_ReviewText,
+._2g5qNdZU_CommentsGroup ._2g5qNdZU_CommentsContainer ._2g5qNdZU_CommentsLabel {
+    color: var(--ctp-subtext1)
+}
+._b5AGtz9j_ReviewIconThumbsUpColor {
+    fill: var(--ctp-blue);
+}
+._b5AGtz9j_ReviewIconThumbsUp {
+    background: var(--ctp-base);
+}
+._2g5qNdZU_CommentsGroup ._2g5qNdZU_CommentsContainer ._2g5qNdZU_UpVotesIcon,
+._2g5qNdZU_CommentsGroup ._2g5qNdZU_CommentsContainer ._2g5qNdZU_CommentIcon {
+    fill: var(--ctp-text);
+}
+
+/* Cloud Sync */
+._cuOVbdpY_CloudSyncProblem {
+    background-color: var(--ctp-surface0);
+}
+._cuOVbdpY_CloudSyncProblem.gpfocus {
+    background-color: var(--ctp-surface1);
+}
+._cuOVbdpY_CloudIconSVG > path:nth-child(2) {
+    fill: var(--ctp-yellow);
+}
+._ebV80Z5s_Active ._ebV80Z5s_RadioButton,
+._ebV80Z5s_Active ._ebV80Z5s_RadioButton:hover {
+    background-color: var(--ctp-base);
+    box-shadow: inset 0px 0px 0px 6px var(--ctp-accent-color);
+}
+._ebV80Z5s_DialogChoiceButton._ebV80Z5s_Active.DialogButton._DialogLayout.Secondary._EifR99lo_Button.Focusable.gpfocus.gpfocuswithin > ._ebV80Z5s_RadioButton {
+    background-color: var(--ctp-accent-color);
+    box-shadow: inset 0px 0px 0px 6px var(--ctp-base);
+}
+._ebV80Z5s_RadioButton {
+    background-color: var(--ctp-base);
+}
+
+/* Trading Cards Fix */
+._2xYVEwYv_BadgeInfo ._2xYVEwYv_BadgeName {
+    color: var(--ctp-accent-color);
+}
+._2xYVEwYv_BadgeInfo ._2xYVEwYv_BadgeLevel {
+    color: var(--ctp-subtext1);
+}
+._2xYVEwYv_CardsLeft {
+    color: var(--ctp-subtext0);
+}
+._2xYVEwYv_Badge._2xYVEwYv_EmptyCircle {
+    border-color: var(--ctp-overlay0);
+}
+._2xYVEwYv_Card._2xYVEwYv_Unowned ._2xYVEwYv_CardContainer, ._2xYVEwYv_Card._2xYVEwYv_Loading ._2xYVEwYv_CardContainer {
+    background-color: var(--ctp-surface0);
+}
+
+/* Media Menu */
+._awNNWnmm_TabContentsScroll._TabContentsScroll._otzIPpej_ScrollPanel._otzIPpej_ScrollY.Panel.Focusable {
+  background-color: var(--ctp-base);
+}
+._awNNWnmm_TabHeaderRowWrapper._awNNWnmm_Floating {
+  background-color: var(--ctp-mantle);
+}
+._5HznvByP_ScreenshotHeaderBanner ._5HznvByP_SortOrder {
+  color: var(--ctp-subtext1);
+}
+._5HznvByP_Screenshot {
+  background-color: var(--ctp-surface0);
+}
+/* media view text */
+._mP9RJOCZ_Metadata {
+  font-size: 0px;
+}
+/* media view background */
+._mP9RJOCZ_FloatingItemControls {
+  background: rgba(var(--ctp-base-rgb), 0.5);
+  backdrop-filter: blur(10px);
+}
+/* media view icon background */
+._mP9RJOCZ_ButtonBox._mP9RJOCZ_Secondary {
+  background-color: var(--ctp-surface0);
+  box-shadow: none;
+}
+/* icon background hover */
+._mP9RJOCZ_ButtonBox._mP9RJOCZ_Interactable._mP9RJOCZ_Secondary:hover, ._mP9RJOCZ_ButtonBox._mP9RJOCZ_Interactable._mP9RJOCZ_Secondary.gpfocus {
+  background-color: var(--ctp-accent-color);
+  box-shadow: none;
+  color: var(--ctp-base);
+}
+/* media view icon */
+._mP9RJOCZ_ButtonBox.gpfocus svg {
+  color: var(--ctp-base);
+}
+._mP9RJOCZ_ButtonBox {
+  color: var(--ctp-text);
+}
+/* delete screenshot buttons */
+button.DialogButton.Primary {
+  background: var(--ctp-surface0);
+  color: var(--ctp-text)
+}
+button.DialogButton.Primary.gpfocus {
+  background: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+button.DialogButton {
+  color: var(--ctp-text);
+  background: var(--ctp-surface0);
+}
+button.DialogButton.gpfocus {
+  color: var(--ctp-base);
+  background: var(--ctp-accent-color);
+}
+/* Friends Menu Fix */
+.chattabs_ChatTab_2Vrcp.chattabs_Active_Lrqoj.GamepadMode.gpfocus, .GamepadMode .chattabs_ChatTab_2Vrcp.chattabs_Active_Lrqoj.gpfocus {
+  background-color: var(--ctp-surface0);
+}
+.ChatHistorySelector {
+  background: var(--ctp-surface0)
+}
+.SteamDeckChats.gpfocuswithin .RightSideButtonContainer .AddFriendButton, .SteamDeckChats.gpfocuswithin .RightSideButtonContainer .inviteAnotherFriendButton,
+._XoplU5rX_chatTextarea,
+button._XoplU5rX_chatSubmitButton._XoplU5rX_disabled.Focusable {
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-text);
+}
+button._XoplU5rX_chatSubmitButton._XoplU5rX_disabled.Focusable {
+  border-left: 2px solid var(--ctp-base);
+}
+.msg.timeDivision.GamepadMode, .GamepadMode .msg.timeDivision {
+  color: var(--ctp-subtext0);
+}
+.timeDivision .preHorizDivider {
+  background-color: var(--ctp-surface0);
+}
+.chatEntry.Panel.Focusable.gpfocuswithin > form > button {
+  background-color: var(--ctp-accent-color);
+}
+.chatEntry.Panel.Focusable.gpfocuswithin > form > button > svg > path {
+  fill: var(--ctp-base);
+}
+button._XoplU5rX_chatSubmitButton._XoplU5rX_disabled.Focusable > svg > path {
+  fill: var(--ctp-text);
+}
+.ChatHistoryContainer.gpfocus .msg.timeDivision {
+  color: var(--ctp-subtext1);
+}
+.multiChatDialog.GamepadMode .speakerTimeStamp, .GamepadMode .multiChatDialog .speakerTimeStamp {
+  color: var(--ctp-subtext0)
+}
+.messages_SpeakerName_Default_2NMuV.GamepadMode, .GamepadMode .messages_SpeakerName_Default_2NMuV {
+  color: var(--ctp-accent-color);
+}
+.msgText,
+.friendslist_LastMessage_3HNwU.GamepadMode, .GamepadMode .friendslist_LastMessage_3HNwU {
+  color: var(--ctp-text);
+}
+.GamepadMode.friendlist .TabPanelHeader .NewChatGroupButton.gpfocus, .GamepadMode.friendlist .TabPanelHeader .AddFriendButton.gpfocus, .GamepadMode.friendlist .TabPanelHeader .FriendsInvitesButton.gpfocus {
+  background-color: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+._EifR99lo_GamepadDialogContent ._DialogInputContainer.gpfocus, ._EifR99lo_GamepadDialogContent ._DialogInputContainer.Active {
+  color: var(--ctp-text);
+  background-color: var(--ctp-surface0);
+}
+.DialogTextInputBase:read-only {
+  background-color: var(--ctp-mantle);
+}
+.FriendPicker .FriendPickerFriendList.GamepadMode.gpfocus, .GamepadMode .FriendPicker .FriendPickerFriendList.gpfocus {
+  background-color: var(--ctp-surface0);
+}
+.FriendPicker_SuggestedFriend.gpfocus .friend {
+  background-color: var(--ctp-surface0) !important;
+}
+
+/* Library Fix */
+._Ro9NXXx1_AppGridSectionLabel {
+  color: var(--ctp-subtext1);
+  font-weight: 400
+}
+._Ro9NXXx1_AppGridSectionHeader ._Ro9NXXx1_Rule {
+  background: var(--ctp-surface0);
+}
+._E9TkPRCA_LibraryItemBoxSubscript {
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-subtext1);
+}
+
+/* Add A Friend */
+.friendinvites_InvitesList_3i8Fo {
+  background-color: var(--ctp-base);
+}
+.friendinvites_AddFriendSection_3BjIx .friendinvites_Title_1ZEdD {
+  color: var(--ctp-text);
+}
+.friendinvites_AddFriendSection_3BjIx .friendinvites_Description_KI_gF,
+.friendinvites_FriendCodeSection_39nte .friendinvites_Caption__XK9j {
+  color: var(--ctp-subtext1);
+}
+.friendinvites_FriendCodeSection_39nte .friendinvites_FriendCode_27408 {
+  background-color: var(--ctp-mantle);
+  border: 1px solid var(--ctp-surface0);
+}
+.friendinvites_FriendCodeSection_39nte .friendinvites_Code_1-bTQ {
+  color: var(--ctp-accent-color);
+}
+.friendinvites_InvitesSectionHeader_3B_sJ {
+  color: var(--ctp-subtext0);
+}
+.friendinvites_InvitesRow_35_aF.gpfocuswithin {
+  background-color: var(--ctp-surface0);
+}
+
+/* Game Launch Popup Fix */
+._gj5zD1lQ_ConfigurationHeader {
+  color: var(--ctp-subtext1);
+}
+._gj5zD1lQ_LaunchStatus {
+  color: var(--ctp-text);
+}
+
+._gj5zD1lQ_ConfigurationName {
+  color: var(--ctp-subtext0);
+}
+/* Your Account Menu */
+button._guvuNVRL_FatButton svg {
+  color: var(--ctp-text);
+}
+button._guvuNVRL_FatButton ._guvuNVRL_Label {
+  color: var(--ctp-subtext1);
+}
+button._guvuNVRL_FatButton ._guvuNVRL_Details {
+  color: var(--ctp-subtext0);
+}
+._guvuNVRL_Highlight {
+  color: var(--ctp-accent-color);
+} 
+
+/* Post Game Summary Fix */
+.BasicUI ._PCGLx3qM_GamePlaySummaryHeader {
+  color: var(--ctp-text);
+}
+._PCGLx3qM_EventHeaderBlock {
+  color: var(--ctp-subtext1);
+}
+._GWYRkBdJ_Featured ._GWYRkBdJ_TextSection ._GWYRkBdJ_Name {
+  color: var(--ctp-text);
+}
+._GWYRkBdJ_Featured ._GWYRkBdJ_TextSection ._GWYRkBdJ_Desc {
+  color: var(--ctp-subtext0);
+}
+._GWYRkBdJ_Featured ._GWYRkBdJ_TextSection ._GWYRkBdJ_Stats {
+  color: var(--ctp-overlay0);
+}

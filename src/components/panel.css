@@ -1,0 +1,141 @@
+/*
+PANELS
+stuff for the top bar and footer
+*/
+
+/* Footer background */
+._3AYJPRJR_BasicFooter {
+  backdrop-filter: blur(var(--ctp-blur));
+  background-color: rgba(var(--ctp-crust-rgb)var(--ctp-opacity));
+  border-color: var(--ctp-crust);
+}
+
+/*
+TOP BAR
+*/
+
+._GXJzUoT6_SearchBox,
+.searchbar_SearchContainer_161Tj ._GXJzUoT6_SearchIconRight,
+._ehWSiALG_Clock,
+.BasicUI ._ehWSiALG_Header {
+  color: var(--ctp-text) !important;
+}
+._ehWSiALG_HeaderDownloadContainer ._ehWSiALG_HeaderAppPortraitContainer ._ehWSiALG_HeaderDownloadProgressBarBackground ._ehWSiALG_HeaderDownloadProgressBar {
+  background-color: var(--ctp-blue) !important;
+}
+._ehWSiALG_Header::before {
+  background: rgba(var(--ctp-crust-rgb)var(--ctp-opacity)) !important;
+  backdrop-filter: blur(var(--ctp-blur)) !important;
+}
+._LlewZgR3_URLBar ._LlewZgR3_URL {
+  background: var(--ctp-crust) !important;
+}
+._GXJzUoT6_SearchAndTitleContainer,
+._GXJzUoT6_SearchIconRight{
+  color: var(--ctp-text) !important;
+}
+._GXJzUoT6_SearchAndTitleContainer ._GXJzUoT6_SearchIconLeft {
+  color: var(--ctp-text);
+}
+/* hover */
+._2HnVd7wV6yVaTiXfrBe3gq.gpfocus, ._2HnVd7wV6yVaTiXfrBe3gq.gpfocuswithin {
+  background: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+/* search box */
+._GXJzUoT6_SearchAndTitleContainer._GXJzUoT6_ShowingSearch:not(._GXJzUoT6_VR):hover,
+._GXJzUoT6_SearchAndTitleContainer._GXJzUoT6_ForceExpanded:not(.gpfocuswithin) ._GXJzUoT6_SearchFieldBackground._GXJzUoT6_WhiteBackground,
+#header > div.searchbar_SearchContainer_161Tj._GXJzUoT6_ForceExpanded.Panel.Focusable.gpfocuswithin > input,
+input[type="search" i],
+._GXJzUoT6_SearchFieldBackground._GXJzUoT6_WhiteBackground {
+  background-color: transparent;
+}
+input[type="search" i]::placeholder {
+  color: var(--ctp-subtext0);
+}
+svg._GXJzUoT6_SearchIconLeft._GXJzUoT6_WhiteBackground > path {
+  fill: var(--ctp-text);
+}
+/* cursor blink */
+input[type="search" i] {
+  color: var(--ctp-text) !important;
+  caret-color: var(--ctp-text) !important;
+}
+/* urlbar */
+._LlewZgR3_URLBar ._LlewZgR3_StatusIcon, ._LlewZgR3_URLBar ._LlewZgR3_URL {
+  color: var(--ctp-subtext0);
+}
+
+/* online status */
+.online ._4ZxDBJu4_richPresenceLabel.GamepadMode,
+.GamepadMode .online ._4ZxDBJu4_richPresenceLabel,
+.online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a.GamepadMode,
+.GamepadMode .online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a,
+.online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:hover.GamepadMode,
+.GamepadMode .online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:hover,
+.online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:active.GamepadMode,
+.GamepadMode .online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:active,
+.online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:visited.GamepadMode,
+.GamepadMode .online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:visited {
+  color: var(--ctp-green);
+}
+.awayOrSnooze.online ._4ZxDBJu4_richPresenceLabel.GamepadMode, .GamepadMode .awayOrSnooze.online ._4ZxDBJu4_richPresenceLabel, .awayOrSnooze.online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a.GamepadMode, .GamepadMode .awayOrSnooze.online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a, .awayOrSnooze.online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:hover.GamepadMode, .GamepadMode .awayOrSnooze.online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:hover, .awayOrSnooze.online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:active.GamepadMode, .GamepadMode .awayOrSnooze.online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:active, .awayOrSnooze.online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:visited.GamepadMode, .GamepadMode .awayOrSnooze.online ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:visited {
+  color: var(--ctp-blue);
+}
+.online ._Q3SodnYB_avatarStatus.GamepadMode, .GamepadMode .online ._Q3SodnYB_avatarStatus {
+  background: var(--ctp-accent-color);
+}
+.ingame ._Q3SodnYB_avatarStatus.GamepadMode, .GamepadMode .ingame ._Q3SodnYB_avatarStatus {
+  background: var(--ctp-accent-color);
+}
+.ingame ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel.GamepadMode,
+.GamepadMode .ingame ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel,
+.ingame ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a.GamepadMode,
+.GamepadMode .ingame ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a,
+.ingame ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:hover.GamepadMode,
+.GamepadMode .ingame ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:hover,
+.ingame ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:active.GamepadMode,
+.GamepadMode .ingame ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:active,
+.ingame ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:visited.GamepadMode,
+.GamepadMode .ingame ._4ZxDBJu4_gameName._4ZxDBJu4_richPresenceLabel a:visited,
+.ingame._4ZxDBJu4_twoLine ._4ZxDBJu4_richPresenceLabel.GamepadMode,
+.GamepadMode .ingame._4ZxDBJu4_twoLine ._4ZxDBJu4_richPresenceLabel {
+  color: var(--ctp-green);
+}
+._3h-QRJGxnVOIExtHD1R0f2 {
+  box-shadow: 2px 2px 8px 1px rgba(var(--ctp-crust-rgb), .3);
+}
+/* chat icon unreads indicator*/
+._RViG2P93_Header_NotificationUnreadMention {
+  background-color: var(--ctp-yellow);
+  box-shadow: none;
+}
+/* game recording indicator */
+._3F5c8fKve9Np3fgNoLL_HA ._1xAwtG6fY2e8cdQSOEB0Uj ._10YlCoSyfryPV400ANy14I {
+  background: var(--ctp-red);
+  border: none;
+}
+/* offline mode indicator */
+#header > [aria-label="Internet Settings"] > svg path[fill="#AD66BB"] {
+fill: var(--ctp-mauve);
+}
+/* battery */
+._ehWSiALG_BatteryIcon svg svg rect,
+._b5GQsn5s_BatteryIcon svg svg rect {
+  fill: var(--ctp-green);
+  color: var(--ctp-base);
+}
+._ehWSiALG_BatteryIcon svg svg rect[fill="#E01D79"],
+._b5GQsn5s_BatteryIcon svg svg rect[fill="#E01D79"] {
+  fill: var(--ctp-red);
+}
+._ehWSiALG_HeaderItem._ehWSiALG_BatteryIcon {
+  color: var(--ctp-text);
+}
+/* Updates indicator */
+#header > [aria-label="Update Available"] > svg path[fill="#FFC82C"] {
+fill: var(--ctp-yellow);
+}
+#header > ._2HnVd7wV6yVaTiXfrBe3gq.gpfocuswithin > svg path[fill="#FFC82C"] {
+fill: var(--ctp-surface1);
+}

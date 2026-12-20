@@ -1,0 +1,145 @@
+/*
+DECKY LOADER
+this is also where support for decy plugins lives
+*/
+
+/* decky menu */
+.gamepaddialog_FieldChildren_14_HB > div {
+  color: var(--ctp-subtext1) !important;
+}
+._EifR99lo_FieldChildrenInner {
+  color: var(--ctp-text);
+}
+.deckyStoreCardDescription {
+  color: var(--ctp-subtext1) !important;
+}
+.deckyStoreCardDescriptionRootLink {
+  color: var(--ctp-yellow) !important;
+}
+/* update status text */
+.Mlgx-ApV1rLC2F6xc4J4- .p0xxKK3ZUU1muQIFKd-DZ ._1-WaO6kg_B8sblq-HefuBh {
+  color: var(--ctp-subtext0) !important;
+}
+/* generic background */
+._2RXNRKWY8jL7xwgGYUfLfU div:has(style) {
+  background: var(--ctp-base);
+}
+/* css loader */
+/* store */
+.bg-storeBg {
+  background: var(--ctp-mantle) !important;
+}
+.CSSLoader_ThemeCard_Container {
+  background-color: var(--ctp-surface0) !important;
+}
+.theme-data-container {
+  background: var(--ctp-base) !important;
+}
+.button-bg {
+  background: var(--ctp-base) !important;
+}
+.blue-button {
+  background: var(--ctp-accent-color) !important;
+}
+.blue-button.gpfocuswithin {
+  background: var(--ctp-base) !important;
+}
+.blue-text {
+  color: var(--ctp-accent-color) !important;
+}
+.gray-text {
+  color: var(--ctp-subtext0) !important;
+}
+.image-number-container {
+  background: var(--ctp-base);
+}
+.target-text {
+  background: var(--ctp-surface0) !important;
+  color: var(--ctp-accent-color) !important;
+}
+.target-text.gpfocuswithin {
+  background: var(--ctp-text) !important;
+  color: var(--ctp-surface0) !important;
+}
+/* settings */
+.cl_themesettings_togglecontainer > div {
+  background: var(--ctp-surface0) !important;
+}
+.cl_profilesettings_radiocontainer {
+  background: var(--ctp-surface0) !important;
+}
+/* update notifier */
+.CssLoader_ThemeBrowser_SingleItem_NotifBubble {
+  background: linear-gradient(45deg, transparent 49%, var(--ctp-yellow) 50%) !important;
+}
+.CSSLoader_ThemeCard_NotifBubble {
+  background: linear-gradient(135deg, var(--ctp-yellow) 50%, transparent 51%) !important;
+  color: var(--ctp-base) !important;
+}
+
+/* steamgriddb */
+#sgdb-wrap #local-images-container .asset-label {
+color: var(--ctp-text) !important;
+}
+#sgdb-wrap #local-images-container .asset-wrap > .Panel .action-overlay .action-button {
+background-color: rgba(var(--ctp-surface0-rgb), 0.75) !important;
+backdrop-filter: blur(3px);
+}
+#sgdb-wrap #local-images-container .asset-wrap > .Panel .action-overlay .action-button > svg {
+fill: var(--ctp-text) !important;
+}
+#sgdb-wrap #local-images-container .asset-wrap > .Panel .action-overlay .action-button.gpfocus, #sgdb-wrap #local-images-container .asset-wrap > .Panel .action-overlay .action-button:hover {
+background-color: var(--ctp-accent-color) !important;
+}
+#sgdb-wrap #local-images-container .asset-wrap > .Panel .action-overlay .action-button.gpfocus > svg, #sgdb-wrap #local-images-container .asset-wrap > .Panel .action-overlay .action-button:hover > svg {
+fill: var(--ctp-base) !important;
+}
+#sgdb-wrap {
+background: var(--ctp-base) !important;
+}
+#sgdb-wrap #images-container .asset-box-wrap .author {
+color: var(--ctp-text);
+text-shadow: none !important;
+}
+#sgdb-wrap #images-container .asset-box-wrap .chips .chip {
+background: var(--ctp-surface0) !important;
+}
+.BasicUI ._pKOkjExI_AppGridFilterText {
+  color: var(--ctp-text);
+}
+._pKOkjExI_AppGridFilterHeader:before, ._pKOkjExI_AppGridFilterHeader:after {
+  background-color: var(--ctp-overlay0);
+}
+#sgdb-wrap .spinnyboi {
+background: var(--ctp-base) !important;
+}
+/* tabmaster */
+/* background */
+.tab-master-modal-scope ._EifR99lo_ModalPosition > ._EifR99lo_GamepadDialogContent {
+  background: var(--ctp-base) !important;
+}
+/* hover background */
+.tab-master-modal-scope .start-focused {
+  background-color: var(--ctp-surface0) !important;
+  animation-name: none !important;
+}
+/* include in this tab */
+._NFxvzWhH_PanelSectionTitle {
+  color: var(--ctp-text);
+}
+/* body text */
+.field-item-container ._EifR99lo_FieldLabel {
+  color: var(--ctp-subtext1) !important;
+}
+/* seperators */
+.tab-master-modal-scope .filter-start-cont .filter-line {
+  background: var(--ctp-surface0) !important;
+}
+/* filter label text */
+.tab-master-modal-scope .filter-start-cont .filter-accordion-arrow, .tab-master-modal-scope .filter-start-cont .filter-label {
+  color: var(--ctp-subtext1) !important;
+}
+/* DeckSP */
+.profile-name-container {
+  color: var(--ctp-subtext1) !important;
+}

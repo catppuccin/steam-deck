@@ -1,0 +1,251 @@
+/*
+STEAM MENU
+right side menu
+*/
+
+/* Main Menu Fix */
+._22Zq8BkS_ItemIcon, ._22Zq8BkS_ItemLabel {
+  color: var(--ctp-text) !important;
+}
+._Kp4Buf0X_EventType._Kp4Buf0X_EventType28 {
+  color: var(--ctp-yellow);
+}
+._Kp4Buf0X_EventType._Kp4Buf0X_EventType13 {
+  color: var(--ctp-blue);
+}
+._Kp4Buf0X_EventType._Kp4Buf0X_EventType11,
+._Kp4Buf0X_EventType._Kp4Buf0X_EventType23,
+._Kp4Buf0X_EventType._Kp4Buf0X_EventType35 {
+  color: var(--ctp-green);
+}
+._Kp4Buf0X_EventType._Kp4Buf0X_EventType14 {
+  color: var(--ctp-flamingo);
+}
+/* remove dropshadow */
+[class="_3kHmfV9Pej6JhVOBMGhcgq"] {
+  box-shadow: none;
+}
+/* ugly seperator */
+._33RkHXjHPoThT-d4uAt-n6 {
+  background: var(--ctp-surface0);
+}
+/* mainmenu fix by GrodanBool */
+.BasicUI ._22Zq8BkS_Container ._3apLK4XGwOjawDa-8X1CUadiv, div[role=menuitem] ._sk5Sf7Mo_Content {
+  color: var(--ctp-text);
+}
+.BasicUI ._22Zq8BkS_Container ._3apLK4XGwOjawDa-8X1CUadiv, div[role=menuitem] svg {
+  color: var(--ctp-text);
+}
+.BasicUI ._22Zq8BkS_Container ._3apLK4XGwOjawDa-8X1CUadiv, div[role=menuitem] div:first-child:nth-last-child(3) {
+  background: var(--ctp-accent-color);
+}
+/* mainmenu highlight */
+[class="_1BbM8Qq8OL5N8gL4PYH397"]:has(.gpfocus) {
+  background: var(--ctp-surface0);
+}
+@keyframes _1HnqFT3fbAw0ADaVlUzeNn {
+  0%, 100% {
+    background: transparent;
+  }
+}
+@keyframes _1HTvA0ji8Y-wN-gFU8e48c {
+  0%, 100% {
+    background: transparent;
+  }
+}
+/* update settings cog ! */
+[aria-label="Settings"] [class="_3xZ3ZujYllkNRr5UdDfNmz"] svg path + path {
+  fill: var(--ctp-yellow);
+}
+
+/* in-game menus */
+/* hover */
+._xfZ18oWU_NavigationMenuItem.gpfocus {
+  animation-name: none;
+  mix-blend-mode: normal;
+  background-color: var(--ctp-surface0);
+}
+/* header color */
+._ehWSiALG_Header._ehWSiALG_HeaderOpaque {
+  background-color: var(--ctp-crust);
+}
+/* footer color */
+._3T1iFy2maYycwqgFuzERyf._2PZqiulqsNwAphWn25K5uZ {
+  background-color: var(--ctp-crust);
+}
+
+/* Controller settings */
+._zjA7UbA1_ControllerConfiguratorSummary ._zjA7UbA1_DirectAccessButton:focus {
+  background-color: var(--ctp-surface0);
+}
+._zjA7UbA1_ControllerInputDisplay ._zjA7UbA1_StandardControl,
+._zjA7UbA1_ControllerInputDisplay ._zjA7UbA1_ActivatorText,
+._zjA7UbA1_ControlsListSection ._zjA7UbA1_StandardControl {
+  color: var(--ctp-subtext0);
+}
+._zjA7UbA1_ControlsListSection ._zjA7UbA1_Title {
+  color: var(--ctp-subtext1);
+}
+
+/* Achievements */
+._GWYRkBdJ_UnlockedLabel,
+._GWYRkBdJ_AchivementCarouselItemDetails ._GWYRkBdJ_Name,
+._GWYRkBdJ_LockedAchievementsLabel,
+._SGp2bsv8_AchievementTitle,
+._2UpV2ekLOgBRHsAaqcedCB ._2LSKtMWWMT5Pne2vGJOtiF {
+  color: var(--ctp-text);
+}
+._GWYRkBdJ_UnlockedLabelPercent,
+._SGp2bsv8_AchievementGlobalPercentage {
+  color: var(--ctp-overlay0);
+}
+._GWYRkBdJ_AchivementCarouselItemDetails ._GWYRkBdJ_Description,
+._GWYRkBdJ_AchivementCarouselItemDetails ._GWYRkBdJ_Achieved,
+._SGp2bsv8_AchievementDescription,
+._SGp2bsv8_ListTitle,
+._SGp2bsv8_ProgressCount,
+._sTODxRjF_Stat ._sTODxRjF_StatLabelAndValue ._sTODxRjF_Label,
+._SGp2bsv8_HeaderText,
+._SGp2bsv8_GlobalAchievementListItem ._SGp2bsv8_Content ._SGp2bsv8_Percent,
+._3wXF00ta53M5KmhHkYtrzs ._2fFW2raBfeDt3WOPB-aQAq, ._3wXF00ta53M5KmhHkYtrzs ._3Y63d79wKiXs14rvBcrsDx {
+  color: var(--ctp-subtext1)
+}
+._SGp2bsv8_AchievementListItemBase,
+._SGp2bsv8_AchievementList {
+  background-color: var(--ctp-base);
+}
+._SGp2bsv8_UnlockDate {
+  color: var(--ctp-accent-color)
+}
+._UFB1IzGN_ProgressBar {
+  background-color: var(--ctp-surface0);
+}
+._UFB1IzGN_ProgressBar ._UFB1IzGN_Percent {
+  background-color: var(--ctp-accent-color) !important;
+}
+._gZW9SP73_HiddenLabel,
+._sTODxRjF_Container ._sTODxRjF_Title,
+._SGp2bsv8_GlobalAchievementListItem ._SGp2bsv8_Content ._SGp2bsv8_Info ._SGp2bsv8_Title {
+  color: var(--ctp-text);
+}
+.BasicUI ._gZW9SP73_HiddenLabel {
+  background: var(--ctp-surface0)
+}
+._sTODxRjF_Stat ._sTODxRjF_StatLabelAndValue ._sTODxRjF_TextValue,
+._SGp2bsv8_GlobalAchievementListItem ._SGp2bsv8_Content ._SGp2bsv8_Info ._SGp2bsv8_Description {
+  color: var(--ctp-subtext0);
+}
+._SGp2bsv8_GlobalAchievementListItem {
+  background-color: var(--ctp-mantle)
+}
+._SGp2bsv8_GlobalAchievementListItem ._SGp2bsv8_Content ._SGp2bsv8_ProgressFill {
+  background-color: var(--ctp-surface0);
+}
+._SGp2bsv8_GlobalAchievementListItem ._SGp2bsv8_UnlockContainer svg {
+  color: var(--ctp-accent-color);
+}
+
+/* Guides */
+._20zaWZN0_GuideList,
+._20zaWZN0_GuideListItemBase,
+._20zaWZN0_GuidesHomeHeader,
+._xfZ18oWU_AppColumn._xfZ18oWU_FocusedColumn {
+  background-color: var(--ctp-base);
+}
+._20zaWZN0_GuideListItemBase {
+  border-top: 1px solid var(--ctp-surface0);
+}
+._20zaWZN0_GuideTitle,
+._20zaWZN0_ListTitle {
+  color: var(--ctp-text);
+}
+._20zaWZN0_GuideAuthor {
+  color: var(--ctp-accent-color);
+}
+._20zaWZN0_GuideDescription,
+._20zaWZN0_UGCRatingStars > svg,
+._20zaWZN0_GuideList ._20zaWZN0_NoGuides{
+  color: var(--ctp-subtext0)
+}
+._20zaWZN0_OverlayGuidesHome ._20zaWZN0_GuidesHomeHeader ._20zaWZN0_AppName {
+  color: var(--ctp-text);
+}
+._20zaWZN0_OverlayGuidesHome ._20zaWZN0_GuidesHomeHeader ._20zaWZN0_GuidesHomeHeaderDesc,
+._20zaWZN0_PageNumber,
+._20zaWZN0_UGCRating ._20zaWZN0_UGCTotalRatings {
+  color: var(--ctp-subtext1);
+}
+._20zaWZN0_GuidesHomeHeader {
+  border-bottom: 1px solid var(--ctp-surface0);
+}
+._20zaWZN0_GuideDetails ._20zaWZN0_GuideDetailsHeader,
+._20zaWZN0_GuideDetails ._20zaWZN0_TableOfContents,
+._BSZpBQPp_Table ._BSZpBQPp_TableRow,
+._BSZpBQPp_Table ._BSZpBQPp_TableData,
+._BSZpBQPp_TableHeader,
+._BSZpBQPp_Table ._BSZpBQPp_TableData {
+  border-color: var(--ctp-surface0) !important;
+}
+._20zaWZN0_GuideDetails ._20zaWZN0_GuideDetailsTitle {
+  color: var(--ctp-text);
+}
+._20zaWZN0_GuideDetails ._20zaWZN0_GuideDetailsDesc {
+  color: var(--ctp-subtext1);
+}
+._20zaWZN0_GuideDetails ._20zaWZN0_GuideSubSections ._20zaWZN0_SubSectionTitle {
+  color: var(--ctp-accent-color);
+}
+._BSZpBQPp_TableHeader {
+  color: var(--ctp-subtext1);
+}
+._20zaWZN0_SubSection.Panel.Focusable.gpfocuswithin > div._20zaWZN0_SubSectionDesc.Panel.Focusable > div > div > div,
+._20zaWZN0_SubSectionDesc.Panel.Focusable > div > div > div {
+  color: var(--ctp-subtext1);
+}
+._20zaWZN0_UGCControls ._20zaWZN0_VoteIcon._20zaWZN0_ThumbsUpColor {
+  color: var(--ctp-green);
+}
+._20zaWZN0_UGCControls ._20zaWZN0_VoteIcon._20zaWZN0_ThumbsDownColor {
+  color: var(--ctp-red);
+}
+._20zaWZN0_GuideDetails ._20zaWZN0_TableOfContents ._20zaWZN0_TOCEntry {
+  background: none;
+  border-bottom: 1px solid var(--ctp-surface0);
+  color: var(--ctp-subtext1);
+}
+._xfZ18oWU_AppColumn {
+  background-color: var(--ctp-base);
+}
+._20zaWZN0_GuideDetails ._20zaWZN0_GuideSubSections ._20zaWZN0_SubSectionDesc {
+  color: var(--ctp-subtext0);
+}
+/* in-guide headers */
+._2LYsFAwy8wdRJQTNJOUcsT {
+  color: var(--ctp-text);
+}
+/* Spoiler */
+._BSZpBQPp_Spoiler {
+  background-color: var(--ctp-crust);
+}
+._BSZpBQPp_Spoiler:hover, ._BSZpBQPp_Spoiler._BSZpBQPp_Revealed {
+  color: var(--ctp-text);
+}
+
+/* Notes */
+._1Ve4VFO2EEkeNZdel_Asky {
+  background: var(--ctp-mantle);
+  box-shadow: none;
+}
+._1AL7l2CN6z-vuLfp1iCLa {
+  color: var(--ctp-text);
+}
+
+/* Game Recording */
+/* sperators */
+._3uxju288OAPaHnHl8ViA-P {
+  background-color: var(--ctp-surface0);
+}
+/* shortcut descriptions */
+._1rBjwru6vKnQD7tfRGRa5c ._3ESlaOMKmQxjHr9E7NDNq2 {
+  color: var(--ctp-text);
+}

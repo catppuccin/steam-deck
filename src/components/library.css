@@ -1,0 +1,232 @@
+/*
+LIBRARY
+everything specific to the library tab
+the tabs at the top are in widgets.css
+*/
+
+._pKOkjExI_GamepadLibrary {
+  background: var(--ctp-base);
+}
+._s6ZVhnwz_CompatFilterDialog {
+  background: var(--ctp-base);
+}
+._rKoMOS7e_Collection {
+  background: var(--ctp-base);
+}
+._awNNWnmm_Tab.gpfocus ._awNNWnmm_TabCount {
+  color: var(--ctp-base);
+}
+._awNNWnmm_TabCount {
+  color: var(--ctp-text);
+}
+.BasicUI ._cuOVbdpY_MenuButton.Focusable:focus,
+._wGpIi7EP_ShutdownAppButton.gpfocus {
+  background-color: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+/* library tab background */
+._awNNWnmm_GamepadTabbedPage._awNNWnmm_IsUnderHeader ._awNNWnmm_TabHeaderRowWrapper::before, ._awNNWnmm_TabHeaderRowWrapper._awNNWnmm_ScrolledDown::before {
+  backdrop-filter: blur(var(--ctp-blur));
+  background: rgba(var(--ctp-crust-rgb)var(--ctp-opacity));
+  box-shadow: 0px 4px 8px rgba(var(--ctp-crust-rgb)var(--ctp-opacity));
+}
+/* library tab highlight */
+._3eEbSktrstBdLk0dVpnKVI.gpfocus {
+  box-shadow: none;
+}
+._3eEbSktrstBdLk0dVpnKVI.gpfocus svg {
+  color: inherit;
+}
+
+/* collections */
+/* Old, does something??? */
+.DialogLabel, .DialogLabelStrong {
+  color: var(--ctp-text);
+}
+.DialogLabel._satZ1WsX_Required {
+  color: var(--ctp-red);
+}
+._satZ1WsX_Description {
+  background: var(--ctp-base);
+}
+
+/* collection icon */
+.BasicUI ._3IWn-2rn7x98o5fDd0rAxb:focus, .BasicUI ._3IWn-2rn7x98o5fDd0rAxb {
+  background: var(--ctp-surface0);
+  box-shadow: 0px 16px 24px 0px rgba(var(--ctp-crust-rgb), .5);
+}
+.BasicUI ._rKoMOS7e_Collection:focus ._rKoMOS7e_CollectionLabel, .BasicUI ._rKoMOS7e_Collection ._rKoMOS7e_CollectionLabel {
+  color: var(--ctp-text);
+  text-shadow: 0px 2px 4px rgba(var(--ctp-crust-rgb), .5);
+}
+._rKoMOS7e_Collection ._rKoMOS7e_CollectionLabel ._rKoMOS7e_CollectionLabelCount {
+  color: var(--ctp-subtext0);
+}
+/* collection label */
+._1UuM8B1MkiPFqJqO5XkYeZ {
+  color: var(--ctp-text);
+}
+/* delete collection dialog */
+._16sYNwqxz6giarbVaRUl7R .DialogBodyText > span {
+  color: var(--ctp-accent-color) !important;
+}
+.nYduuEpqjIl1jVi5_1sTt ._143lqhMH9fhmkssX-K0UVM svg line, .nYduuEpqjIl1jVi5_1sTt .f9KxlFlc-4JworDwROXxk svg line {
+  stroke: var(--ctp-red);
+}
+.nYduuEpqjIl1jVi5_1sTt ._143lqhMH9fhmkssX-K0UVM svg line {
+  stroke: var(--ctp-crust);
+}
+
+/* library sorting filters */
+/* filters background */
+._s6ZVhnwz_CompatFilterDialog {
+  border: none;
+}
+/* filters header text */
+._s6ZVhnwz_CompatFilterDialogTitle {
+  color: var(--ctp-text);
+}
+/* filters body text */
+._s6ZVhnwz_CompatFilterDialogDescription {
+  color: var(--ctp-subtext1);
+}
+/* filters glyph */
+._8JybvNJN_Knockout {
+  color: var(--ctp-subtext1);
+}
+/* filters buttons */
+._s6ZVhnwz_CompatFilterDialogRow {
+  background-color: var(--ctp-surface0);
+}
+/* filters button subtext */
+._s6ZVhnwz_CompatFilterDescription {
+  color: var(--ctp-subtext1);
+}
+/* filters indicators */
+._s6ZVhnwz_RadioButton {
+  background-color: var(--ctp-base);
+  box-shadow: none;
+  border: 1px solid var(--ctp-text);
+}
+/* disabled status icons */
+._s6ZVhnwz_CompatFilterDialogIcons>svg._s6ZVhnwz_Inactive {
+  color: var(--ctp-subtext0);
+  opacity: 1;
+}
+/* selcted filter indicator */
+._s6ZVhnwz_Active ._s6ZVhnwz_RadioButton, ._s6ZVhnwz_Active ._s6ZVhnwz_RadioButton:hover {
+  background-color: var(--ctp-accent-color);
+  box-shadow: inset 0px 0px 0px 1px var(--ctp-text);
+}
+/* filters hover */
+._s6ZVhnwz_CompatFilterDialogRow.gpfocus {
+  background-color: var(--ctp-accent-color);
+  color: var(--ctp-mantle);
+}
+/* filters hover subtext */
+._s6ZVhnwz_CompatFilterDialogRow.gpfocus ._s6ZVhnwz_CompatFilterDescription {
+  color: var(--ctp-base);
+}
+/* filters hover red icons */
+.gpfocus ._s6ZVhnwz_InvertFocusedIcon {
+  color: var(--ctp-red);
+}
+/* filter advanced button panel */
+.BasicUI ._MGVoWeaC_Container ._MGVoWeaC_FilterArea ._MGVoWeaC_FilterBucket.gpfocuswithin {
+  background-color: var(--ctp-surface0);
+}
+.BasicUI ._MGVoWeaC_Container ._MGVoWeaC_FilterArea ._MGVoWeaC_FilterBucket {
+  background-color: var(--ctp-surface0);
+}
+/* fliters andvanced header text */
+.BasicUI ._MGVoWeaC_Container ._MGVoWeaC_FilterArea ._MGVoWeaC_FilterBucket ._MGVoWeaC_FilterBucketLabel {
+  color: var(--ctp-text);
+}
+/* filters advanced subtext hover */
+.BasicUI ._MGVoWeaC_Container ._MGVoWeaC_FilterArea ._MGVoWeaC_FilterBucket ._MGVoWeaC_FilterBucketBoxes ._MGVoWeaC_Row.gpfocuswithin {
+  background-color: var(--ctp-accent-color);
+  color: var(--ctp-surface0);
+}
+
+/* Soundtracks tab */
+/* background */
+._zJqczYV1_SoundtrackPanel {
+  background: var(--ctp-base);
+}
+/* disabling background image */
+._zJqczYV1_BackgroundContainer ._zJqczYV1_BackgroundBlurArt {
+  filter: none;
+  -webkit-mask-image: var(--ctp-base);
+  opacity: 0;
+}
+/* album art */
+._zJqczYV1_AlbumArt {
+  filter: none;
+}
+/* header text */
+._zJqczYV1_SoundtrackContainer ._zJqczYV1_Header ._zJqczYV1_AlbumName {
+  color: var(--ctp-text)
+}
+/* artist text */
+._zJqczYV1_SoundtrackContainer ._zJqczYV1_Header ._zJqczYV1_ArtistName {
+  color: var(--ctp-subtext1);
+}
+/* album info */
+._zJqczYV1_ParentGameLink {
+  color: var(--ctp-subtext1);
+}
+._zJqczYV1_ParentAppName {
+  color: var(--ctp-subtext1);
+}
+._zJqczYV1_AlbumStatsContainer {
+  color: var(--ctp-subtext1)
+}
+._zJqczYV1_SoundtrackContainer ._zJqczYV1_Header ._zJqczYV1_StatsAndParent ._zJqczYV1_AlbumStats {
+  color: var(--ctp-subtext1)
+}
+/* disc indicator */
+._zJqczYV1_SoundtrackContainer ._zJqczYV1_Content ._zJqczYV1_RightColumn ._zJqczYV1_TrackListContainer ._zJqczYV1_Disc {
+  background: var(--ctp-surface0);
+  color: var(--ctp-text);
+}
+/* track name */
+._zJqczYV1_SoundtrackContainer ._zJqczYV1_Content ._zJqczYV1_RightColumn ._zJqczYV1_TrackListContainer ._zJqczYV1_TrackListing {
+  color: var(--ctp-subtext1);
+}
+._zJqczYV1_SoundtrackContainer ._zJqczYV1_Content ._zJqczYV1_RightColumn ._zJqczYV1_TrackListContainer ._zJqczYV1_TrackListing._zJqczYV1_Playing {
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-subtext1);
+}
+/* track info */
+._zJqczYV1_SoundtrackContainer ._zJqczYV1_Content ._zJqczYV1_RightColumn ._zJqczYV1_TrackListContainer ._zJqczYV1_TrackListing ._zJqczYV1_TrackNumber {
+  color: var(--ctp-text);
+}
+._zJqczYV1_SoundtrackContainer ._zJqczYV1_Content ._zJqczYV1_RightColumn ._zJqczYV1_TrackListContainer ._zJqczYV1_TrackListing ._zJqczYV1_TrackLength {
+  color: var(--ctp-subtext0);
+}
+
+/* soundtracks tab - media player */
+/* music icon */
+._zJqczYV1_CurrentTrackContainer svg {
+  color: var(--ctp-text);
+}
+/* title text */
+._zJqczYV1_CurrentTrack {
+  color: var(--ctp-text);
+}
+/* play buttons */
+button._PAUE2g0a_IconButton.gpfocus svg path {
+  stroke: var(--ctp-base);
+  fill: var(--ctp-base) !important;
+}
+button._PAUE2g0a_IconButton._PAUE2g0a_Active svg path {
+  fill: var(--ctp-text);
+}
+button._PAUE2g0a_IconButton svg path {
+  fill: var(--ctp-subtext0);
+}
+/* progress bar hover */
+._PAUE2g0a_ControlBlock ._PAUE2g0a_Progress.gpfocuswithin {
+  animation-name: none;
+  background-color: var(--ctp-surface0);
+}

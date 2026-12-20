@@ -1,0 +1,29 @@
+/*
+SEARCH
+*/
+
+._ztqcVOAa_GamepadSearch {
+  background: var(--ctp-base);
+}
+._ztqcVOAa_ResultTemplate.gpfocuswithin ._ztqcVOAa_ResultTemplateDescriptionRow ._ztqcVOAa_Description {
+  color: var(--ctp-text);
+}
+._ztqcVOAa_ResultTemplate.gpfocuswithin ._ztqcVOAa_ResultTemplateDescriptionRow ._ztqcVOAa_Icon {
+  color: var(--ctp-text);
+}
+._ztqcVOAa_ResultTemplateDescriptionRow ._ztqcVOAa_Description {
+  color: var(--ctp-text);
+}
+._ztqcVOAa_ResultTemplateDescriptionRow ._ztqcVOAa_Icon {
+  color: var(--ctp-text);
+}
+._ztqcVOAa_NoResultsFound {
+  color: var(--ctp-text);
+}
+._2AspdzRb6jdNiu9dLgTm5Q.gpfocuswithin ._3K3BxF9C7wIjPeECKwAMFj {
+  box-shadow: 0px 12px 16px 0px rgba(var(--ctp-crust-rgb), .32);
+}
+/* Media upload */
+._EifR99lo_ModalPosition > ._EifR99lo_GamepadDialogContent {
+  background: var(--ctp-base);
+}
