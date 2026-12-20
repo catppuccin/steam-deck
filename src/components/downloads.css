@@ -1,0 +1,211 @@
+/*
+DOWNLOADS
+don't put download progress bars here put them in the css file for the menu they show in
+*/
+
+._o3QomEE0_Active ._o3QomEE0_SectionList:hover,
+._21P7c4MWmsU2QSZeL-uyZo.gpfocus ._1VNuYHM6BPBOJspC6zPf5r:not(.IbePLaw-vSvhG1GTenYFg) {
+  background: var(--ctp-surface0);
+}
+._40Fw3zhc_HeroAndLogo
+._40Fw3zhc_HeroContainer
+._40Fw3zhc_HeroGradient {
+  background: none;
+}
+/* main background */
+._o3QomEE0_DownloadsPage {
+  background: var(--ctp-mantle) !important;
+}
+._40Fw3zhc_HeroAndLogo._40Fw3zhc_Empty {
+  background: var(--ctp-base);
+}
+._40Fw3zhc_GraphAndStats {
+  background: var(--ctp-base);
+}
+.BasicUI ._hZCRXDi9_GreyBackground {
+  background: var(--ctp-base);
+}
+._o3QomEE0_SectionItem._o3QomEE0_Active {
+  background: var(--ctp-base);
+}
+._40Fw3zhc_DownloadGraph ._40Fw3zhc_GraphLine {
+  stroke: var(--ctp-green);
+}
+._40Fw3zhc_DownloadGraph ._40Fw3zhc_DiskPoint,
+._40Fw3zhc_DownloadGraphLegend ._40Fw3zhc_Disk {
+  background-color: var(--ctp-green);
+}
+._40Fw3zhc_DownloadGraph ._40Fw3zhc_GraphBarDownload,
+._40Fw3zhc_DownloadGraph ._40Fw3zhc_GraphBarWrapper,
+._40Fw3zhc_DownloadGraphLegend ._40Fw3zhc_Network svg {
+  color: var(--ctp-blue);
+}
+._o3QomEE0_TopBar {
+  background: var(--ctp-blue);
+}
+._o3QomEE0_SectionItemWrapper.gpfocus ._o3QomEE0_SectionItem ._o3QomEE0_Button.DialogButton:enabled svg {
+  color: var(--ctp-base);
+}
+._o3QomEE0_SectionItemWrapper .Panel .Focusable .gpfocus .gpfocuswithin {
+  background-color: var(--ctp-surface0);
+}
+/* no internet error */
+._1SyggnJY6qbRSmbZpkK3-H ._2ns4wnmgr4XBzARpwn2NZ1._1ia3Wetvb6Jx1P6qi8vFJh {
+  color: var(--ctp-red);
+}
+/* scheduled update hours */
+._117rQTHH1RIewY7sSlvg3Z ._34F9wkevkmNM4yJfpPQ0GL {
+  color: var(--ctp-subtext0);
+}
+/* scheduled games hover */
+._o3QomEE0_SectionItem:hover, ._o3QomEE0_SectionItem._o3QomEE0_Dragging {
+  background-color: var(--ctp-surface0) !important;
+}
+._o3QomEE0_SectionItemWrapper.gpfocus ._o3QomEE0_SectionItem:not(._o3QomEE0_Active) {
+  animation-name: none;
+}
+/* downloads top secton */
+.BasicUI ._o3QomEE0_TopSection ._o3QomEE0_Section {
+  background-color: var(--ctp-base);
+}
+._o3QomEE0_SectionItemWrapper.gpfocus:not(._o3QomEE0_Autofocused) ._o3QomEE0_SectionItem._o3QomEE0_Active {
+  animation-name: none;
+  background-color: var(--ctp-surface0);
+}
+.BasicUI ._o3QomEE0_TopSection {
+  box-shadow: none;
+}
+._o3QomEE0_Active.gpfocuswithin ._o3QomEE0_SectionList {
+  border-color: var(--ctp-overlay0);
+}
+/* no recent downloads text */
+.BasicUI ._o3QomEE0_EmptyTransfers ._o3QomEE0_Text {
+  color: var(--ctp-subtext0);
+}
+/* DOWNLOADED text */
+._o3QomEE0_ProgressDetails {
+  color: var(--ctp-overlay0);
+}
+/* game content text */
+._o3QomEE0_ContentType {
+  color: var(--ctp-text) !important;
+}
+/* network icons */
+._40Fw3zhc_LegendRow ._40Fw3zhc_Network svg {
+  color: var(--ctp-blue);
+}
+/* network speed */
+._40Fw3zhc_LegendRow ._40Fw3zhc_LegendText {
+  color: var(--ctp-subtext1);
+}
+._40Fw3zhc_Stat ._40Fw3zhc_Figure {
+  color: var(--ctp-text);
+}
+/* downloading data text */
+._o3QomEE0_ActiveItemProgressBar ._o3QomEE0_Label {
+  color: var(--ctp-text);
+}
+/* download icon */
+._o3QomEE0_ActiveItemProgressBar .-OgRzXqfwOvAWFZS3Rk_N {
+  color: var(--ctp-text);
+}
+/* download bar */
+._o3QomEE0_SectionItemStatus ._o3QomEE0_ProgressBar._o3QomEE0_Network div {
+  background-color: var(--ctp-blue);
+}
+._o3QomEE0_SectionItemStatus ._o3QomEE0_ProgressBar {
+  background-color: var(--ctp-surface0);
+}
+/* install bar */
+._o3QomEE0_SectionItemStatus ._o3QomEE0_ProgressBar._o3QomEE0_Disk div {
+  background-color: var(--ctp-green);
+}
+/* paused bar */
+._o3QomEE0_SectionItem:hover ._o3QomEE0_ProgressBar._o3QomEE0_NotActive div {
+  background-color: var(--ctp-text);
+}
+._o3QomEE0_SectionItemStatus ._o3QomEE0_ProgressBar._o3QomEE0_NotActive div {
+  background-color: var(--ctp-overlay0);
+}
+/* estimated time */
+._o3QomEE0_DownloadSectionActiveItem ._o3QomEE0_Bottom ._o3QomEE0_DownloadTimeRemaining {
+  color: var(--ctp-subtext0);
+}
+/* Old Download Menu Fixes */
+._40Fw3zhc_StatsPanel ._40Fw3zhc_Figure,
+._o3QomEE0_SectionTitle ._o3QomEE0_TitleAndCount ._o3QomEE0_Title, ._o3QomEE0_SectionJumpBar ._o3QomEE0_TitleAndCount ._o3QomEE0_Title,
+._o3QomEE0_SectionItem ._o3QomEE0_Name{
+  color: var(--ctp-text);
+}
+._40Fw3zhc_StatsPanel ._40Fw3zhc_Stat,
+._o3QomEE0_AutoUpdateHours,
+._o3QomEE0_SectionTitle ._o3QomEE0_Count,
+._o3QomEE0_ProgressDetails ._o3QomEE0_Value {
+  color: var(--ctp-overlay0);
+}
+.GamepadMode ._o3QomEE0_SectionItemWrapper.gpfocus ._o3QomEE0_SectionItemStatus ._o3QomEE0_ProgressBar._o3QomEE0_NotActive div {
+  background-color: var(--ctp-overlay0);
+}
+._o3QomEE0_SectionTitle ._o3QomEE0_Rule {
+  background-color: var(--ctp-surface0);
+}
+._o3QomEE0_PatchNotes {
+  color: var(--ctp-blue);
+}
+._o3QomEE0_SectionItemStatus,
+._o3QomEE0_SectionItemStatus ._o3QomEE0_State ._o3QomEE0_InProgress {
+  color: var(--ctp-subtext0);
+}
+._o3QomEE0_SectionItem ._o3QomEE0_Button, ._o3QomEE0_SectionItem ._o3QomEE0_Button:enabled, ._o3QomEE0_SectionItem ._o3QomEE0_Button:active, ._o3QomEE0_SectionItem ._o3QomEE0_Button:hover, ._o3QomEE0_SectionItem ._o3QomEE0_Button:enabled:active:hover, ._o3QomEE0_SectionItem ._o3QomEE0_Button.DialogButton:enabled {
+  color: var(--ctp-text);
+}
+._o3QomEE0_SectionItemWrapper.gpfocus ._o3QomEE0_SectionItem ._o3QomEE0_Button.DialogButton:enabled {
+  background-color: var(--ctp-accent-color) !important;
+}
+._40Fw3zhc_DownloadGraphLegend ._40Fw3zhc_LegendText {
+  color: var(--ctp-subtext0);
+}
+._o3QomEE0_ProgressDetails ._o3QomEE0_Value._o3QomEE0_InProgress,
+._o3QomEE0_SectionItemStatus ._o3QomEE0_Progress,
+._o3QomEE0_SectionItem._o3QomEE0_Active ._o3QomEE0_Button.DialogButton:enabled,
+._o3QomEE0_RemoveAllButton._o3QomEE0_RemoveAllButton.DialogButton:enabled {
+  color: var(--ctp-text);
+}
+._o3QomEE0_ContentType {
+  color: var(--ctp-overlay0);
+}
+
+/*
+DISPLAY-OFF DOWNLOADS
+*/
+
+/* text */
+._2SPKQ0YDxtXr1PNvw9egV_ ._2BiOSc9SZcEoVjke1tEi-t {
+  color: var(--ctp-text);
+}
+._2SPKQ0YDxtXr1PNvw9egV_ ._3BIkG8Vle-bUt5GZXT0CW9 ._2Nw2cnkMIdir7Iq5S8ep-i ._16Izz_srDEgTSDxl41LbHD {
+  color: var(--ctp-subtext0);
+}
+/* box art shadow */
+.BasicUI ._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:hover._3VOR2AeYATx3qSE0I-Pm-5, .BasicUI ._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC._2YsY_x7hLyKlUqjX9bhn0R._3VOR2AeYATx3qSE0I-Pm-5 {
+  box-shadow: 0px 12px 10px 0px rgba(var(--ctp-crust-rgb), 0.8);
+}
+/* remaining */
+._2SPKQ0YDxtXr1PNvw9egV_ ._3BIkG8Vle-bUt5GZXT0CW9 ._2Nw2cnkMIdir7Iq5S8ep-i ._3v1lvwchPfLDIf-JpVJxdE {
+  color: var(--ctp-blue);
+}
+/* background */
+._2Xi7l3bV5Qnl9UMZkXGs_a {
+  background-color: var(--ctp-base);
+}
+/* top bar */
+._2Xi7l3bV5Qnl9UMZkXGs_a ._32i3Xdi-CbzGtt9Xyi9qb6 ._10ZdNOQ2ImDgQB_MVLKgO3 {
+  color: var(--ctp-text);
+}
+/* footer */
+._32P7o9T4YjMTCXZpHIoPAB ._3GuzdIy7OdJ0wbBLGNEcD1 {
+  color: var(--ctp-subtext1);
+}
+._2Xi7l3bV5Qnl9UMZkXGs_a .TQp9sqPDuy-wmmJN7oKc7 {
+  background-color: var(--ctp-crust);
+}

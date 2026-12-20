@@ -1,0 +1,627 @@
+/*
+SETTINGS
+both the main settings page and the game settings since they share a lot of code
+make sure ui widgets (button, sliders, heavily reused things like capsule art, etc) are in widgets.css
+*/
+
+/*
+SETTINGS
+*/
+
+/* buttons */
+button._EifR99lo_Button.DialogButton,
+button._EifR99lo_Button.DialogButton.Primary,
+button._EifR99lo_Button.DialogButton:enabled,
+button._EifR99lo_Button.DialogButton:enabled.Primary,
+button._EifR99lo_Button.DialogButton:active,
+button._EifR99lo_Button.DialogButton:active.Primary,
+button._EifR99lo_Button.DialogButton:hover,
+button._EifR99lo_Button.DialogButton:hover.Primary,
+button._EifR99lo_Button.DialogButton:enabled:active:hover,
+button._EifR99lo_Button.DialogButton:enabled:active:hover.Primary {
+  background: var(--ctp-surface0) !important;
+  color: var(--ctp-text);
+}
+button._EifR99lo_Button.DialogButton.gpfocus,
+button._EifR99lo_Button.DialogButton:active,
+button._EifR99lo_Button.DialogButton:enabled.gpfocus,
+button._EifR99lo_Button.DialogButton:enabled:active,
+button._EifR99lo_Button.DialogButton:active.gpfocus,
+button._EifR99lo_Button.DialogButton:active:active,
+button._EifR99lo_Button.DialogButton:hover.gpfocus,
+button._EifR99lo_Button.DialogButton:hover:active,
+button._EifR99lo_Button.DialogButton:enabled:active:hover.gpfocus,
+button._EifR99lo_Button.DialogButton:enabled:active:hover:active {
+  background: var(--ctp-accent-color) !important;
+  color: var(--ctp-base);
+}
+/* button subtext */
+button._EifR99lo_Button.DialogButton.gpfocus span,
+button._EifR99lo_Button.DialogButton:active span,
+button._EifR99lo_Button.DialogButton:enabled.gpfocus span,
+button._EifR99lo_Button.DialogButton:enabled:active span,
+button._EifR99lo_Button.DialogButton:active.gpfocus span,
+button._EifR99lo_Button.DialogButton:active:active span,
+button._EifR99lo_Button.DialogButton:hover.gpfocus span,
+button._EifR99lo_Button.DialogButton:hover:active span,
+button._EifR99lo_Button.DialogButton:enabled:active:hover.gpfocus span,
+button._EifR99lo_Button.DialogButton:enabled:active:hover:active span {
+  color: var(--ctp-base);
+}
+/* card background */
+.eKmEXJCm_lgme24Fp_HWt._2CCdODv0vfzOMrEBUzZwfI,
+._3Vl2zkYPoCpw1q_1n28D3z  {
+  background: color-mix(in oklab, var(--ctp-surface0) 40%, var(--ctp-base));
+}
+._EifR99lo_Field._EifR99lo_HighlightOnFocus.gpfocus,
+._EifR99lo_Field._EifR99lo_HighlightOnFocus.gpfocuswithin {
+  background: color-mix(in oklab, var(--ctp-surface0) 70%, var(--ctp-base)) !important;
+}
+
+/* text box */
+._EifR99lo_BasicTextInput {
+  color: var(--ctp-subtext0);
+}
+/* unfocused textbox */
+.BasicUI ._EifR99lo_BasicTextInput, .BasicUI ._EifR99lo_BasicTextInput:not(.disabled):not(.gpfocus):hover {
+  background: var(--ctp-surface0);
+  color: var(--ctp-subtext0);
+}
+/* focused text box */
+/* THIS VALUE IS MODIFIED SOMEWHERE ELSE PLEASE FIX!!!!!!! */
+.DesktopUI .DialogTextInputBase:focus, .DialogTextInputBase:focus-within {
+  background-color: var(--ctp-accent-color) !important;
+  color: var(--ctp-base) !important;
+}
+/* disabled checkboxs */
+.DialogCheckbox.Disabled, .DialogCheckbox_Container.Disabled {
+  filter: none;
+}
+/* header text */
+._EifR99lo_GamepadDialogContent .DialogHeader {
+  color: var(--ctp-text);
+}
+/* subheader */
+.SettingsDialogSubHeader {
+  color: var(--ctp-text);
+}
+/* subheader secondary text */
+._EifR99lo_GamepadDialogContent .DialogBodyText {
+  color: var(--ctp-text);
+}
+/* surface highlight text */
+._EifR99lo_Field._EifR99lo_HighlightOnFocus.gpfocus ._EifR99lo_FieldLabel, ._EifR99lo_Field._EifR99lo_HighlightOnFocus.gpfocuswithin ._EifR99lo_FieldLabel {
+  color: var(--ctp-text);
+}
+._EifR99lo_Field._EifR99lo_HighlightOnFocus.gpfocus ._EifR99lo_FieldDescription, ._EifR99lo_Field._EifR99lo_HighlightOnFocus.gpfocuswithin ._EifR99lo_FieldDescription {
+  color: var(--ctp-text);
+}
+/* nin***do button layout */
+._EifR99lo_FieldIcon._EifR99lo_Front {
+  filter: var(--ctp-text-filter);
+}
+/* disabled buttons? */
+button._EifR99lo_Button.DialogButton.Disabled, button._EifR99lo_Button.DialogButton[disabled], button._EifR99lo_Button.DialogButton:enabled.Disabled, button._EifR99lo_Button.DialogButton:enabled[disabled], button._EifR99lo_Button.DialogButton:active.Disabled, button._EifR99lo_Button.DialogButton:active[disabled], button._EifR99lo_Button.DialogButton:enabled:active:hover.Disabled, button._EifR99lo_Button.DialogButton:enabled:active:hover[disabled] {
+  opacity: 1;
+  color: var(--ctp-overlay0) !important;
+}
+/* button shadows */
+.eKmEXJCm_lgme24Fp_HWt button.cXzBZxhPBl7fZs9LODEnc.DialogButton.gpfocus, .eKmEXJCm_lgme24Fp_HWt button.cXzBZxhPBl7fZs9LODEnc.DialogButton:enabled.gpfocus, .eKmEXJCm_lgme24Fp_HWt button.cXzBZxhPBl7fZs9LODEnc.DialogButton:active.gpfocus, .eKmEXJCm_lgme24Fp_HWt button.cXzBZxhPBl7fZs9LODEnc.DialogButton:enabled:active:hover.gpfocus {
+  box-shadow: 0px 4px 4px rgba(var(--ctp-crust-rgb), .3);
+}
+/* about info */
+._EifR99lo_LabelFieldValue {
+  color: var(--ctp-subtext0);
+}
+/* Sidebar */
+/* hightlight */
+._2mL2HfT5AkDXRi1YBnRWKa:focus {
+  background: linear-gradient(90deg, color-mix(in oklab, var(--ctp-accent-color) 70%, var(--ctp-base)) 0%, color-mix(in oklab, var(--ctp-accent-color) 5%, var(--ctp-mantle))) !important;
+  border-left: 2px solid var(--ctp-accent-color);
+}
+._2mL2HfT5AkDXRi1YBnRWKa._1ELdDY5kb5jxjXe-FpWBo5 {
+  color: var(--ctp-text);
+  background: linear-gradient(90deg, color-mix(in oklab, var(--ctp-accent-color) 50%, var(--ctp-base)) 0%, color-mix(in oklab, var(--ctp-accent-color) 2%, var(--ctp-mantle)));
+}
+/* sidebar text */
+._4hESt2MY_PagedSettingsDialog_PageListItem {
+  color: var(--ctp-text);
+}
+/* sidebar background */
+._1d6VIquCc410kNE7rDAje6 {
+  background: var(--ctp-mantle) !important;
+}
+/* sidebar seperator */
+._3sUwukdeKdKRTojXu4I3ga {
+  background: var(--ctp-surface0);
+}
+
+/* multi option toggle */
+.HijmccPB1BKyhOwhX1EVl._3-_jME_xsuvgT3Dvq4bw_q, .HijmccPB1BKyhOwhX1EVl._3-_jME_xsuvgT3Dvq4bw_q:hover {
+  background: var(--ctp-accent-color);
+  color: var(--ctp-surface0);
+}
+.HijmccPB1BKyhOwhX1EVl {
+  text-shadow: none;
+  background-color: var(--ctp-surface0);
+  color: var(--ctp-subtext1);
+}
+._1ml4SNc3LIyBDHIf8ekVSw {
+  background-color: var(--ctp-mantle);
+  color: var(--ctp-subtext1);
+  box-shadow: inset 0 1px 1px 0px rgba(var(--ctp-crust-rgb), .5);
+}
+.HijmccPB1BKyhOwhX1EVl:not(._3-_jME_xsuvgT3Dvq4bw_q)+.HijmccPB1BKyhOwhX1EVl:not(._3-_jME_xsuvgT3Dvq4bw_q)::before {
+  background: transparent;
+}
+
+/* sliders and toggles */
+._Zg58p7Ea_SliderTrack {
+  --left-track-color: var(--ctp-accent-color);
+}
+._EifR99lo_ToggleRail {
+  background: var(--ctp-surface0) !important;
+}
+._Zg58p7Ea_SliderTrack, ._Zg58p7Ea_SliderNotchTick {
+  background-color: var(--ctp-mantle);
+}
+._Zg58p7Ea_SliderNotchTick._Zg58p7Ea_TickActive {
+  background: var(--ctp-accent-color) !important;
+}
+._Zg58p7Ea_SliderNotchLabel {
+  color: var(--ctp-subtext1);
+}
+._Zg58p7Ea_SliderHandle{
+  background: var(--ctp-text);
+}
+._EifR99lo_On>._EifR99lo_ToggleSwitch{
+  background: var(--ctp-text);
+}
+._EifR99lo_ToggleSwitch{
+  background: var(--ctp-text);
+}
+._9Ql-oVe_j8E-vsDdyVdWo.gpfocus:not(.aIeh3X5T2M074RLW1qn6_) ._1PQppcgkuXQAiFPar9AGi-,
+._23hjXB5XSry64xirVGpWAY:not(._35GyZGA7tDmWzs9spPBe41).gpfocus ._11PBfip2UlKlY3vWSz8PA4 {
+  border-color: var(--ctp-overlay2);
+}
+._1PQppcgkuXQAiFPar9AGi-,
+._11PBfip2UlKlY3vWSz8PA4 {
+  box-shadow: 0px 0px 5px rgba(var(--ctp-base-rgb), .35);
+}
+/* toggle hover */
+._EifR99lo_Toggle.gpfocus:after {
+  background-color: var(--ctp-accent-color);
+}
+
+/* System */
+/* software update gradient */
+.Evi7gq_iuz9HbjzrCjgUG::after {
+  box-shadow: inset 0px -15px 10px -10px var(--ctp-crust);
+}
+/* deck with ! sidebar */
+.gNwozyl1BAcDyyhUKvx1Y > :nth-child(1) ._3oALQTKb_fq_yVJAuTkwdb ._3f2IOwoVFEcJNNmmRXIMK8 svg path {
+  fill: var(--ctp-text);
+}
+.gNwozyl1BAcDyyhUKvx1Y > :nth-child(1) ._3oALQTKb_fq_yVJAuTkwdb ._3f2IOwoVFEcJNNmmRXIMK8 svg path + path {
+  fill: var(--ctp-yellow);
+}
+
+/* Internet */
+/* ip address header */
+.BasicUI ._EifR99lo_GamepadDialogContent .DialogControlsSectionHeader {
+  color: var(--ctp-text);
+}
+
+/* Notifications */
+/* show/play toast/sound */
+._2zGUtyw-lRSsEUPY1qaqf7 ._27r3CjIYhU20TsukVgm25C,
+.bTuHD5QOYlrI7ljo-zst7 {
+  color: var(--ctp-text);
+}
+/* show (type) */
+._PxFNrUxD_ToggleHeader._PxFNrUxD_ToggleHeader {
+  color: var(--ctp-subtext0);
+}
+/* steam notifications discription */
+._PxFNrUxD_NotificationDescription {
+  color: var(--ctp-subtext0);
+}
+/* expanded description */
+._21Uc0N6TIRIw4LIZzQnsdE {
+  background: var(--ctp-base);
+}
+._1u5y7VbwvOwncjMsMqnFUz {
+  background-color: var(--ctp-mantle);
+}
+.DialogToggle_Label span {
+  color: var(--ctp-subtext1);
+}
+._1u5y7VbwvOwncjMsMqnFUz {
+  box-shadow: inset 0px 2px 3px rgba(var(--ctp-crust-rgb), .5);
+}
+/* Bluetooth */
+/* not connected text */
+._kPaMbDof_NotConnectedLabel {
+  color: var(--ctp-overlay0);
+}
+
+/* Downloads */
+/* updates to installed games text */
+._79dEvShr_SettingsDialogDescriptionText {
+  color: var(--ctp-subtext0);
+}
+/* for  example: (game) */
+._ZSDYGBEE_DownloadBody ._ZSDYGBEE_LastGamePlayed {
+  color: var(--ctp-blue);
+}
+/* In Game */
+/* steam networking text */
+.DialogBody a {
+  color: var(--ctp-blue);
+}
+
+/* Steam Family */
+/* header text */
+._jdZzm8ZV_FamilyGroup ._jdZzm8ZV_FamilyNameRow ._jdZzm8ZV_YourFamily {
+  color: var(--ctp-text);
+}
+/* family name */
+._jdZzm8ZV_FamilyGroup ._jdZzm8ZV_FamilyNameRow ._jdZzm8ZV_FamilyName {
+  color: var(--ctp-accent-color);
+}
+/* family icon */
+._3RNLmzBdpcg55exL2SwhT1 ._3K8Afwm4bvd9vSIzAz9siX ._1RfVQWVozb8NJ_wmCLAtxP>svg {
+  color: var(--ctp-text);
+}
+/* profile background */
+._kkA7z2zc_FamilyMemberRow,
+._2LyGIHuQ8SFKb5T262YUvg.GamepadMode, .GamepadMode ._2LyGIHuQ8SFKb5T262YUvg {
+  background-color: var(--ctp-surface0);
+}
+/* role icon */
+._kkA7z2zc_RoleIcon {
+  filter: var(--ctp-text-filter);
+}
+/* role text */
+._kkA7z2zc_RoleName {
+  color: var(--ctp-text);
+}
+/* Me button */
+._kkA7z2zc_MeBadge {
+  color: var(--ctp-base);
+  background-color: var(--ctp-green);
+}
+
+/* Storage */
+/* drive select */
+.BasicUI ._tTQwnZZA_IsSelected {
+  background-color: var(--ctp-surface0);
+}
+/* drive icon */
+._tTQwnZZA_IsSelected ._tTQwnZZA_DriveName, ._tTQwnZZA_IsSelected ._tTQwnZZA_DriveSize, ._tTQwnZZA_IsSelected svg {
+  color: var(--ctp-subtext0);
+}
+._tTQwnZZA_DriveSettingsButton {
+  color: var(--ctp-subtext0);
+}
+/* drive name text */
+._tTQwnZZA_DriveName, ._tTQwnZZA_DriveSize {
+  color: inherit !important;
+}
+/* drive name hover */
+.BasicUI ._tTQwnZZA_InstallFolder:focus {
+  background-color: var(--ctp-accent-color);
+}
+/* default drive star */
+._tTQwnZZA_InstallFolder ._tTQwnZZA_FolderInfo svg, ._tTQwnZZA_IsSelected ._tTQwnZZA_FolderInfo svg  {
+  color: var(--ctp-yellow);
+}
+/* updates */
+._tTQwnZZA_DriveUsageUpdates {
+  background-color: var(--ctp-red);
+}
+/* games */
+._tTQwnZZA_DriveUsageGames {
+  background-color: var(--ctp-blue);
+}
+/* DLC */
+._tTQwnZZA_DriveUsageDLC {
+  background-color: var(--ctp-lavender);
+}
+/* shaders */
+._tTQwnZZA_DriveUsageShader {
+  background-color: var(--ctp-mauve);
+}
+/* media */
+._tTQwnZZA_DriveUsageMedia {
+  background-color: var(--ctp-green);
+}
+._tTQwnZZA_DriveUsageWorkshop {
+  background-color: var(--ctp-green);
+}
+/* non-steam */
+._tTQwnZZA_DriveUsageOtherDot {
+  background-color: var(--ctp-yellow);
+}
+._tTQwnZZA_DriveUsageOther {
+  background-color: var(--ctp-yellow);
+}
+._tTQwnZZA_OtherInfo svg {
+  color: var(--ctp-subtext0);
+}
+/* free space */
+._tTQwnZZA_DriveUsageIndicator {
+  background: repeating-linear-gradient(315deg, var(--ctp-surface0), var(--ctp-surface0) 10px, var(--ctp-surface1) 10px, var(--ctp-surface1) 20px);
+}
+._tTQwnZZA_DriveUsageIndicator, ._tTQwnZZA_IsSelected, ._tTQwnZZA_DriveSettingsButton {
+  background-color: var(--ctp-surface0);
+}
+/* items and size on disk text */
+._tTQwnZZA_AppsGrid ._tTQwnZZA_AppHeader, ._WYHXELyy_BasicHomeDropDownControlButton._WYHXELyy_SortingDropDownControlButton {
+  color: var(--ctp-text);
+}
+/* size on disk hover */
+._WYHXELyy_BasicHomeDropDownControlButton:focus {
+  background: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+/* game names */
+._tTQwnZZA_AppsGrid ._tTQwnZZA_AppBodyLeft ._tTQwnZZA_AppName, ._tTQwnZZA_AppsGrid ._tTQwnZZA_AppBodyRight ._tTQwnZZA_AppSize {
+  color: var(--ctp-text);
+}
+/* please format text */
+._tTQwnZZA_StorageDriveInfo ._tTQwnZZA_MessageContainer {
+  color: var(--ctp-text);
+}
+/* press Y to format this drive */
+._tTQwnZZA_StorageDriveInfo ._tTQwnZZA_MessageContainer ._tTQwnZZA_HowTo ._tTQwnZZA_Glyph {
+  filter: var(--ctp-red-filter)
+}
+._tTQwnZZA_StorageDriveInfo ._tTQwnZZA_MessageContainer ._tTQwnZZA_HowTo {
+  color: var(--ctp-red);
+}
+/* move content drive select */
+._Bg3uEpqC_contextMenuItem._Bg3uEpqC_Selected {
+  background: var(--ctp-base);
+  color: var(--ctp-text);
+}
+
+/* Game Recording */
+/* NEW logo */
+._L9JpLJcP_HeaderContent ._L9JpLJcP_NewItemBug {
+  color: var(--ctp-base);
+  background: var(--ctp-peach);
+}
+/* learn more text */
+.DialogBody ._79dEvShr_SettingsLink, ._79dEvShr_SettingsLink {
+  color: var(--ctp-text);
+}
+/* selected button */
+._L9JpLJcP_RecordingModeOption ._L9JpLJcP_Pip._L9JpLJcP_ActivePip {
+  border: 1px solid var(--ctp-text);
+  background-color: var(--ctp-accent-color);
+}
+/* selected background */
+._L9JpLJcP_RecordingModeOption._L9JpLJcP_Active {
+  background-color: var(--ctp-surface0);
+}
+/* background */
+._L9JpLJcP_RecordingModeOption {
+  background-color: var(--ctp-surface0);
+}
+/* hover background */
+._L9JpLJcP_RecordingModeOption:hover, ._L9JpLJcP_RecordingModeOption.gpfocus {
+  background-color: var(--ctp-surface0);
+}
+/* secondary header text */
+._L9JpLJcP_RecordingModeOption ._L9JpLJcP_Content ._L9JpLJcP_Header {
+  color: var(--ctp-text);
+}
+/* text */
+._L9JpLJcP_RecordingModeOption ._L9JpLJcP_Content ._L9JpLJcP_Body {
+  color: var(--ctp-subtext1);
+}
+/* unselected button */
+._L9JpLJcP_RecordingModeOption ._L9JpLJcP_Pip {
+  border: 1px solid var(--ctp-text);
+  background-color: var(--ctp-base);
+}
+/* STEAM + A */
+._zjA7UbA1_InlineChordContainer ._zjA7UbA1_InlineChordControlBinding {
+  color: var(--ctp-subtext1);
+}
+/* default recording quality indicator */
+._1UpteyCApeHSfG-Tw-3H3m {
+  color: var(--ctp-subtext0);
+}
+/* recording quality overlay */
+/* quality selector */
+._2LsLgumx7NT9ZRATSxgxG9 ._2DPH_p-EuIcRdESFW1Of1E {
+  color: var(--ctp-text);
+}
+._2LsLgumx7NT9ZRATSxgxG9 {
+  color: var(--ctp-subtext1);
+}
+.gpfocus ._2LsLgumx7NT9ZRATSxgxG9 {
+  color: var(--ctp-base);
+}
+/* description */
+._4o-62zIm7LJA71ljfrNwU {
+  color: var(--ctp-subtext1);
+}
+/* bit rate table */
+._3Xmnqry-Y0tCwhsHXuZh_W {
+  color: var(--ctp-subtext0);
+  background-color: var(--ctp-mantle);
+}
+._3Xmnqry-Y0tCwhsHXuZh_W th {
+  color: var(--ctp-subtext1);
+}
+/* compression label */
+.gpfocus ._2LsLgumx7NT9ZRATSxgxG9 ._2DPH_p-EuIcRdESFW1Of1E {
+  color: var(--ctp-mantle);
+}
+
+/* Home */
+._J5rxTYCm_BasicHome {
+  color: var(--ctp-subtext0);
+}
+/* Settings Menu Fixes */
+._tTQwnZZA_InstallFolder {
+  color: var(--ctp-subtext1);
+}
+.BasicUI ._tTQwnZZA_AppsGrid ._tTQwnZZA_AppBodyLeft ._tTQwnZZA_AppInfo ._tTQwnZZA_AppUsageValue {
+  color: var(--ctp-subtext0);
+}
+._tTQwnZZA_AppsGrid ._tTQwnZZA_AppBodyLeft ._tTQwnZZA_AppInfo svg {
+  color: var(--ctp-subtext0);
+}
+.BasicUI ._tTQwnZZA_AppsGrid ._tTQwnZZA_AppBody:focus {
+  background-color: var(--ctp-surface0);
+}
+._tTQwnZZA_DriveUsageText, ._tTQwnZZA_DriveUsageNumber {
+  color: var(--ctp-text);
+}
+._tTQwnZZA_DriveUsageNumber, ._tTQwnZZA_AppsGrid ._tTQwnZZA_AppHeader ._tTQwnZZA_AppHeaderValue {
+  color: var(--ctp-subtext0);
+}
+._tTQwnZZA_LibraryContent ._tTQwnZZA_DriveUsage ._tTQwnZZA_DriveName {
+  color: var(--ctp-text) !important;
+}
+._tTQwnZZA_DriveSize {
+  color: var(--ctp-subtext0) !important;
+}
+.BasicUI ._tTQwnZZA_InstallFolder:focus ._tTQwnZZA_DriveName, .BasicUI ._tTQwnZZA_InstallFolder:focus ._tTQwnZZA_DriveSize, .BasicUI ._tTQwnZZA_InstallFolder:focus svg {
+  color: var(--ctp-base) !important;
+}
+._EifR99lo_Field.gpfocuswithin ._EifR99lo_LabelFieldValue {
+  color: var(--ctp-subtext0);
+}
+._puuzZTTC_DropDownLabelTitle, ._puuzZTTC_DropDownLabelTitle, ._puuzZTTC_DropDownLabelUpperDescription, ._puuzZTTC_DropDownLabelDescription {
+  color: var(--ctp-subtext0);
+}
+.gpfocus ._puuzZTTC_DropDownLabelUpperDescription, .gpfocus ._puuzZTTC_DropDownLabelTitle, .gpfocus ._puuzZTTC_DropDownLabelDescription {
+  color: var(--ctp-base);
+}
+._PI3yTh1T_NintendoSwitchLayoutToggle ._PI3yTh1T_NintendoSwitchLayoutToggleDesc, ._Y1HZCx4V_StartupMoviesSelectionDesc {
+  color: var(--ctp-subtext0);
+}
+._EifR99lo_GamepadDialogContent .DialogControlsSectionHeader {
+  border-color: var(--ctp-surface0);
+}
+.gamepaddialog_FieldLeadIcon_OKYIj > svg > path {
+  fill: var(--ctp-subtext0);
+}
+svg._Ue6j2xPY_LargerIcon > path {
+  fill: var(--ctp-subtext0);
+}
+#Main > div > div._z07lj6nf_TopLevelTransitionSwitch > div > div > div > div > div > div > div.DialogContentTransition._4hESt2MY_PagedSettingDialog_ContentColumn.Panel.Focusable.gpfocuswithin > div > div > div > div > div > div.DialogBody > div._EifR99lo_Field._EifR99lo_WithFirstRow._EifR99lo_VerticalAlignCenter._EifR99lo_InlineWrapShiftsChildrenBelow._EifR99lo_WithBottomSeparatorStandard._EifR99lo_ChildrenWidthFixed._EifR99lo_ExtraPaddingOnChildrenBelow._EifR99lo_StandardPadding._EifR99lo_HighlightOnFocus.Panel.Focusable.gpfocuswithin > div > div.gamepaddialog_FieldChildren_14_HB > button > div > div.DialogDropDown_CurrentDisplay > div > div > div._puuzZTTC_DropDownLabelUpperDescription {
+color: var(--ctp-base);
+}
+.gamepadslider_SliderControlWithIcon_2M8Pt.gpfocuswithin {
+  color: var(--ctp-text);
+}
+._MLZ6szgC_HiddenGameLabel ._MLZ6szgC_GameCount {
+  color: var(--ctp-text);
+}
+#ModalDialogOverlay_Modal_18 > div > div.BasicUIContextMenu._Bg3uEpqC_BasicContextMenuModal > div > div > div._Bg3uEpqC_contextMenuItem.contextMenuItem._Bg3uEpqC_Selected.Panel.Focusable._Bg3uEpqC_Focused.gpfocus.gpfocuswithin > div > div > div._puuzZTTC_DropDownLabelUpperDescription,
+#ModalDialogOverlay_Modal_18 > div > div.BasicUIContextMenu._Bg3uEpqC_BasicContextMenuModal > div > div > div._Bg3uEpqC_contextMenuItem.contextMenuItem.Panel.Focusable._Bg3uEpqC_Focused.gpfocus.gpfocuswithin > div > div > div._puuzZTTC_DropDownLabelUpperDescription {
+color: var(--ctp-base);
+}
+#header > div.searchbar_SearchContainer_161Tj._GXJzUoT6_ForceExpanded.Panel.Focusable > input {
+  background: transparent;
+}
+#header > div.searchbar_SearchContainer_161Tj._GXJzUoT6_ForceExpanded.Panel.Focusable > svg._GXJzUoT6_SearchIconLeft {
+color: var(--ctp-text);
+}
+._rZxMtYTw_InfoIcon {
+  color: var(--ctp-blue);
+}
+._tTQwnZZA_DriveSettingsButton:hover, ._tTQwnZZA_DriveSettingsButton:focus {
+  background-color: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+._tTQwnZZA_DriveUsageFreeSpace {
+  background-color: var(--ctp-overlay0);
+}
+._6GypnjQ3_TableHeader {
+  color: var(--ctp-text);
+}
+#Main > div > div._z07lj6nf_TopLevelTransitionSwitch > div > div > div > div > div > div > div.DialogContentTransition._4hESt2MY_PagedSettingDialog_ContentColumn.Panel.Focusable.gpfocuswithin > div > div > div > div > div > div.DialogBody > div > div.Panel.Focusable.gpfocuswithin > div._EifR99lo_Field._EifR99lo_WithFirstRow._EifR99lo_VerticalAlignCenter._EifR99lo_InlineWrapShiftsChildrenBelow._EifR99lo_WithBottomSeparatorStandard._EifR99lo_StandardPadding._EifR99lo_HighlightOnFocus.Panel.Focusable > div > div._EifR99lo_FieldLabel > div.gamepaddialog_FieldLeadIcon_OKYIj > svg > path {
+fill: var(--ctp-accent-color);
+}
+._EifR99lo_Field._EifR99lo_WithFirstRow._EifR99lo_VerticalAlignCenter._EifR99lo_InlineWrapShiftsChildrenBelow._EifR99lo_WithBottomSeparatorStandard._EifR99lo_ExtraPaddingOnChildrenBelow._EifR99lo_StandardPadding._EifR99lo_HighlightOnFocus.Panel.Focusable.gpfocuswithin {
+  background: var(--ctp-surface0) !important;
+}
+
+/*
+GAME SETTINGS
+*/
+
+/* Automatic Updates */
+._zzZzSSlx_DefaultOptionText {
+  color: var(--ctp-text);
+}
+/* Game Betas */
+._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody .X3pN_ESh0aoxmm2nK65Hu,
+._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG._231y-BrqpRH85PNLgfseSR {
+  background: var(--ctp-surface0);
+}
+._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody ._3jWpi0kJp_piNEvdMufMmy {
+  border: none;
+}
+._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody ._33vTXbnDrHUQCTEKwJC3Eh {
+  color: var(--ctp-text);
+}
+._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody ._3jWpi0kJp_piNEvdMufMmy ._1LCoWsUrJmZHr7SVX0luaG.dB7T-kfL2b2b0jd9Zg9fa ._2d_FE9TOpHt1FsYhLEpjCp {
+  border-left: 3px solid var(--ctp-accent-color);
+}
+/* Controller */
+/* steam imput status background */
+._zzZzSSlx_AppProperties .DialogBody ._zzZzSSlx_SteamInputStatusGrid {
+  background-color: var(--ctp-surface0);
+}
+/* Enabled, */
+._zzZzSSlx_AppProperties .DialogBody ._zzZzSSlx_SteamInputStatusGrid ._zzZzSSlx_SteamInputStatus {
+  color: var(--ctp-subtext0);
+}
+/* currently used dot */
+._zzZzSSlx_AppProperties .DialogBody ._zzZzSSlx_SteamInputStatusGrid ._zzZzSSlx_Controller ._zzZzSSlx_ControllerPip._zzZzSSlx_ControllerConnected {
+  background-color: var(--ctp-accent-color);
+  filter: none;
+}
+/* DLC name */
+._1FyBL6obxHQ2Z2CsaV2Gbz .DialogBody ._3sXdOJ9DEh5zdS54_ptwgW .bP2Ipgau61tQ0ZGNU5LM {
+  color: var(--ctp-subtext1);
+}
+/* Game Recording */
+._EifR99lo_Field._EifR99lo_Disabled {
+  color: var(--ctp-surface0);
+}
+/* Privacy */
+/* go online pls */
+._1FkllTGljuP1t9Xc6QDhk3 {
+  color: var(--ctp-peach);
+}
+/* your dlc is not private */
+._3S8RX620BmLdH407KK505 ._3cAh02omVEUuC1wX2K36Ma {
+  color: var(--ctp-subtext0);
+}
+/* dlc names */
+._2ULTJEgaq0SZefVsQLCQ6B ._3FcoB9iwXEhr45sPG6g16h .a19KifKnB2YZP_hYoFsar {
+  color: var(--ctp-subtext1);
+}
+/* checkbox */
+._2ULTJEgaq0SZefVsQLCQ6B .DialogCheckbox {
+  background-color: var(--ctp-surface0);
+}
+
+/* Feedback */
+/* body text */
+._3c6bxMGW_CompatibilityDetailRatingSummary {
+  color: var(--ctp-subtext1);
+}
+/* verified text*/
+._3c6bxMGW_CompatibilityDetailRatingSummary ._3c6bxMGW_Verified {
+  color: var(--ctp-green) !important;
+}

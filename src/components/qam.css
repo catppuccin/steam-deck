@@ -1,0 +1,170 @@
+/*
+QAM
+right side menu
+don't put anything for social features (like the chat and voice call tabs) here put that in friends.css
+*/
+
+._2zh9IsDz_HeaderContainer,
+._3AYJPRJR_BasicFooter._3AYJPRJR_QuickAccessFooter {
+  background: var(--ctp-crust);
+}
+._2zh9IsDz_Tabs {
+  background: var(--ctp-mantle);
+  color: var(--ctp-subtext0);
+}
+._2zh9IsDz_HeaderAndFooterVisible ._2zh9IsDz_Menu::before,
+._2zh9IsDz_Tabs::after,
+._2zh9IsDz_QuickAccessMenu {
+  background: var(--ctp-base);
+}
+._2zh9IsDz_Tab {
+  background-color: var(--ctp-mantle);
+  color: var(--ctp-subtext0);
+}
+._2zh9IsDz_KeyboardButton {
+  border: none;
+}
+._2zh9IsDz_Title {
+  background: var(--ctp-base);
+  color: var(--ctp-text);
+  box-shadow: 0 0 8px 12px rgba(var(--ctp-base-rgb), 0.99);
+}
+.GamepadMode.friendlist {
+  background: var(--ctp-base);
+}
+.GamepadMode.friendlist .FriendsListSteamDeckTabs {
+  background-color: var(--ctp-base);
+}
+.ingame.awayOrSnooze ._4ZxDBJu4_richPresenceLabel.GamepadMode,
+.GamepadMode .ingame.awayOrSnooze ._4ZxDBJu4_richPresenceLabel,
+.ingame ._4ZxDBJu4_richPresenceLabel.GamepadMode,
+.GamepadMode .ingame ._4ZxDBJu4_richPresenceLabel,
+.ingame ._4ZxDBJu4_richPresenceLabel a.GamepadMode,
+.GamepadMode .ingame ._4ZxDBJu4_richPresenceLabel a,
+.ingame ._4ZxDBJu4_richPresenceLabel a:hover.GamepadMode,
+.GamepadMode .ingame ._4ZxDBJu4_richPresenceLabel a:hover,
+.ingame ._4ZxDBJu4_richPresenceLabel a:active.GamepadMode,
+.GamepadMode .ingame ._4ZxDBJu4_richPresenceLabel a:active,
+.ingame ._4ZxDBJu4_richPresenceLabel a:visited.GamepadMode,
+.GamepadMode .ingame ._4ZxDBJu4_richPresenceLabel a:visited,
+.friendGroup.gameGroup:not(.OtherGamesGroup) .SteamPlayerGroupFooter.lastInGroup.GamepadMode .count,
+.GamepadMode .friendGroup.gameGroup:not(.OtherGamesGroup) .SteamPlayerGroupFooter.lastInGroup .count,
+.friendGroup.gameGroup:not(.OtherGamesGroup) .SteamPlayerGroupFooter.lastInGroup.GamepadMode .SteamPlayerGroupFooterLabel,
+.GamepadMode .friendGroup.gameGroup:not(.OtherGamesGroup) .SteamPlayerGroupFooter.lastInGroup .SteamPlayerGroupFooterLabel {
+  color: var(--ctp-green);
+}
+.SteamPlayerGroupLines {
+  border-color: var(--ctp-green);
+}
+.online ._4ZxDBJu4_playerName.GamepadMode,
+.GamepadMode .online ._4ZxDBJu4_playerName {
+  color: var(--ctp-blue);
+}
+.awayOrSnooze.online ._4ZxDBJu4_playerName.GamepadMode,
+.GamepadMode .awayOrSnooze.online ._4ZxDBJu4_playerName {
+  color: var(--ctp-blue);
+}
+._b5GQsn5s_LowBattery {
+  background: var(--ctp-yellow);
+}
+.gamepadslider_SliderControlWithIcon_2M8Pt {
+  color: var(--ctp-text);
+}
+._EifR99lo_Field._EifR99lo_WithBottomSeparatorStandard::after {
+  background: var(--ctp-surface0) !important;
+}
+._2zh9IsDz_Tab.gpfocus svg {
+  color: var(--ctp-mantle);
+}
+/* friends & chat */
+/* signed out error */
+.wmIAbjrkSc4iOyPUxSP76 .Tokz1rwexqIaRgXpHGKFP {
+  color: var(--ctp-peach);
+}
+.wmIAbjrkSc4iOyPUxSP76 ._3zzAkjs07B06crFa5T2-Dz {
+  color: var(--ctp-subtext1);
+}
+/* settings */
+._b5GQsn5s_Text {
+  color: var(--ctp-text);
+}
+._EifR99lo_FieldIcon svg {
+  color: var(--ctp-text);
+}
+/* performance */
+._b5GQsn5s_BatteryIcon > div,
+._b5GQsn5s_BatteryPercentageLabel,
+._b5GQsn5s_BatteryDetailsLabels ._b5GQsn5s_BatteryProjectedValue,
+._pUhSUR5H_PerfProfileInfo ._pUhSUR5H_Heading ._pUhSUR5H_Text {
+  color: var(--ctp-text) !important;
+}
+._b5GQsn5s_BatteryDetailsLabels ._b5GQsn5s_BatteryProjectedLabel,
+._pUhSUR5H_PerfProfileInfo ._pUhSUR5H_SubHeading ._pUhSUR5H_Text {
+  color: var(--ctp-subtext0);
+}
+._DcKEKOTS_PerfProfileInfo ._DcKEKOTS_Heading ._DcKEKOTS_Text {
+  color: var(--ctp-subtext0);
+}
+._DcKEKOTS_PerfProfileInfo ._DcKEKOTS_SubHeading ._DcKEKOTS_Text {
+  color: var(--ctp-subtext0);
+}
+/* notificatons */
+/* main text */
+._z11LKzuL_StandardTemplate ._z11LKzuL_Icon, ._z11LKzuL_PinnedTemplate ._z11LKzuL_Icon,
+._KzYECfNk_StandardTemplate ._KzYECfNk_Icon,
+._KzYECfNk_PinnedTemplate ._KzYECfNk_Icon,
+._KzYECfNk_StandardTemplate ._KzYECfNk_Title,
+._KzYECfNk_PinnedTemplate ._KzYECfNk_Title,
+._z11LKzuL_StandardTemplate ._z11LKzuL_Title, ._z11LKzuL_PinnedTemplate ._z11LKzuL_Title,
+._SWDqX6oh_AchievementTextSection ._SWDqX6oh_Name {
+  color: var(--ctp-text);
+}
+/* notifcation time */
+._z11LKzuL_StandardTemplate ._z11LKzuL_Timestamp, ._z11LKzuL_PinnedTemplate ._z11LKzuL_Timestamp {
+  color: var(--ctp-subtext0);
+}
+.BasicUI ._z11LKzuL_StandardTemplateContainer:hover ._z11LKzuL_Timestamp, .BasicUI ._z11LKzuL_StandardTemplateContainer.gpfocus ._z11LKzuL_Timestamp {
+  color: var(--ctp-subtext0);
+}
+/* subtext */
+._z11LKzuL_StandardTemplate ._z11LKzuL_StandardNotificationDescription, ._z11LKzuL_PinnedTemplate ._z11LKzuL_StandardNotificationDescription {
+  color: var(--ctp-subtext1);
+}
+.BasicUI ._SWDqX6oh_AchievementTextSection ._SWDqX6oh_Desc {
+  color: var(--ctp-subtext1);
+}
+/* background hover */
+.BasicUI ._z11LKzuL_StandardTemplateContainer:hover, .BasicUI ._z11LKzuL_StandardTemplateContainer.gpfocus {
+  background-color: var(--ctp-surface0);
+}
+/* unread dot */
+._KzYECfNk_NewIndicator svg,
+.-B93GaGXJf0lPTNh66m4i svg {
+  color: var(--ctp-green);
+  filter: drop-shadow(0px 0px 4px var(--ctp-green));
+}
+/* Notification Menu (old)*/
+._KzYECfNk_StandardTemplate ._KzYECfNk_Timestamp,
+._KzYECfNk_PinnedTemplate ._KzYECfNk_Timestamp,
+._KzYECfNk_StandardTemplate ._KzYECfNk_StandardNotificationSubText,
+._KzYECfNk_PinnedTemplate ._KzYECfNk_StandardNotificationSubText {
+  color: var(--ctp-overlay0);
+}
+._KzYECfNk_StandardTemplate ._KzYECfNk_StandardNotificationDescription,
+._KzYECfNk_PinnedTemplate ._KzYECfNk_StandardNotificationDescription {
+  color: var(--ctp-subtext1);
+}
+._KzYECfNk_StandardTemplate ._KzYECfNk_StandardNotificationSubText,
+._KzYECfNk_PinnedTemplate ._KzYECfNk_StandardNotificationSubText {
+  color: var(--ctp-overlay0)
+}
+/* voice chat tab */
+/* voice chat tab unfocused */
+._2zh9IsDz_Tab._2zh9IsDz_VoiceTab {
+  background-color: var(--ctp-mantle);
+  color: var(--ctp-subtext1);
+}
+/* no active voice chats text */
+._jadbof4z_Title {
+  color: var(--ctp-text);
+}

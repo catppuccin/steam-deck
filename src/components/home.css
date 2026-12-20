@@ -1,0 +1,285 @@
+/*
+HOME PAGE
+*/
+
+/* hovered game glow */
+.gpfocuswithin ~ ._C1nS6cpP_CarouselCapsuleBackgroundGlow,
+:hover ~ ._C1nS6cpP_CarouselCapsuleBackgroundGlow {
+  opacity: 0.5;
+}
+.BasicUI ._E9TkPRCA_FriendsBar._E9TkPRCA_IconsView {
+  bottom: -40px;
+}
+._C1nS6cpP_SubMessage._C1nS6cpP_FriendsInGame {
+  color: var(--ctp-green);
+}
+/* capsule shadow */
+.BasicUI .WYgDg9NyCcMIVuMyZ_NBC.Focusable:focus,
+.BasicUI ._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC:hover:not(._3VOR2AeYATx3qSE0I-Pm-5), .BasicUI ._54PuCatl_tYG836TOs4Mv .WYgDg9NyCcMIVuMyZ_NBC._2YsY_x7hLyKlUqjX9bhn0R:not(._3VOR2AeYATx3qSE0I-Pm-5) {
+  box-shadow: 0px 16px 24px 0px rgba(var(--ctp-crust-rgb), .5);
+}
+/* game name text shadow */
+.BasicUI ._3gwMkKp82bb5aZj4EeQnpi ._3CRLA2FFclTRCznNBgtiIH,
+.BasicUI ._3gwMkKp82bb5aZj4EeQnpi ._3DR9f2B3JQKviESgdrHp1u {
+  text-shadow: 0px 2px 4px rgba(var(--ctp-crust-rgb), .5);
+}
+
+/* home backgrounds */
+._J5rxTYCm_BasicHome._J5rxTYCm_OpaqueBackground {
+  background: var(--ctp-base);
+}
+._QcGXoqZ7_TabbedContent {
+  background: var(--ctp-base);
+}
+/* DO NOT TOUCH THIS VALUE, CHANGING IT WILL BREAK THE HOME FADE EFFECT!!! */
+._awNNWnmm_TabContentsScroll._TabContentsScroll._otzIPpej_ScrollPanel._otzIPpej_ScrollY.Panel.Focusable,
+.WDa0_WKNSWIa38S26gl_T {
+  background-color: transparent !important;
+}
+.gamepadhomerecentgames_RecentGamesBackgroundFadeGradient_1ksIq {
+  background: none;
+}
+
+.BasicUI ._iE3ZBm74_CommunityItem {
+  background: var(--ctp-surface0);
+}
+.BasicUI ._iE3ZBm74_Title {
+  color: var(--ctp-text);
+}
+
+/* current game */
+._tjjBDocm_RecentGamesHeaderLabel {
+  color: var(--ctp-text);
+}
+
+/* library capsule */
+._C1nS6cpP_BasicGameCarouselItem ._C1nS6cpP_TextBoxCarouselContents {
+  background: rgba(var(--ctp-surface0-rgb), 0.67);
+  backdrop-filter: blur(3px);
+}
+
+/* badges */
+/* new to library */
+.N8aJrSpxQ6II4CY_aFdYI {
+  background-color: var(--ctp-blue);
+  color: var(--ctp-base);
+  box-shadow: 0px 1px 8px 0px var(--ctp-base);
+}
+/* background */
+._3VPnvw_CDKU-PQKK1pSDlN {
+  background-color: rgba(var(--ctp-surface0-rgb), 0.7);
+  backdrop-filter: blur(30px);
+}
+/* platform icons */
+._1dzQL1mVR8GTmmSi_kpDgr {
+  filter: var(--ctp-text-filter);
+}
+._1TaKfLOhWBYEPtvv-WJv0n svg {
+  filter: var(--ctp-text-filter);
+}
+._3c6bxMGW_Verified,
+._LnXLZIZz_SteamDeckCompatVerified {
+  color: var(--ctp-green);
+}
+/* steam os verified */
+._1IeRz_QzfsACNiXS4gXHIT {
+  color: var(--ctp-blue);
+}
+._LnXLZIZz_SteamDeckCompatPlayable {
+  color: var(--ctp-peach);
+}
+._LnXLZIZz_SteamDeckCompatUnsupported, ._LnXLZIZz_SteamDeckCompatUnknown {
+  color: var(--ctp-red);
+}
+._C1nS6cpP_Play ._C1nS6cpP_ActionIcon {
+  color: var(--ctp-green);
+}
+._gFV3re5o_FriendsPlayingNowBadge._gFV3re5o_InFriendsTab {
+  color: var(--ctp-base);
+}
+._gFV3re5o_FriendsPlayingNowBadge._gFV3re5o_InFriendsTab._gFV3re5o_TabSelected {
+  background-color: var(--ctp-green);
+  color: var(--ctp-base);
+}
+._awNNWnmm_Tab.gpfocus {
+  background-color: var(--ctp-accent-color);
+  color: var(--ctp-base) !important;
+}
+._awNNWnmm_Tab {
+  color: var(--ctp-text);
+}
+._awNNWnmm_Selected {
+  background-color: var(--ctp-overlay0);
+  color: var(--ctp-text) !important;
+}
+/* install bar */
+.kX-tIJx4a9vKVuUkKJARv .mA39Hqv8LacDppegb_Q_Z {
+  background-color: var(--ctp-blue);
+}
+.kX-tIJx4a9vKVuUkKJARv {
+  background-color: rgba(var(--ctp-surface0-rgb), .7);
+  height: 5.38px;
+}
+/* whats new */
+._Kp4Buf0X_EventInfo {
+  background: var(--ctp-surface0);
+}
+._263GZqVc_RecentlyCompletedItem {
+  background: var(--ctp-crust);
+}
+._263GZqVc_BottomSection {
+  background: var(--ctp-mantle);
+}
+._LLGUZIsx_InLibrary {
+  background: var(--ctp-blue);
+}
+/* dlc release */
+._1f0dZzzkepidbFYKDYcvUS._1FEOxRmreG9vk8CAKLpQHr {
+  color: var(--ctp-mauve);
+}
+._LLGUZIsx_GameCapsule ._LLGUZIsx_BottomBar {
+  background-color: var(--ctp-surface0);
+}
+/* recently updated card text */
+._263GZqVc_PatchNotes ._263GZqVc_EventType._263GZqVc_EventType13 {
+  color: var(--ctp-blue);
+}
+._263GZqVc_PatchNotes {
+  color: var(--ctp-subtext0);
+}
+/* recently updated card top */
+.BasicUI ._263GZqVc_RecentlyCompletedItem {
+  background: var(--ctp-surface0);
+}
+/* recently updated card bottom */
+.BasicUI ._263GZqVc_BottomSection {
+  background-color: var(--ctp-surface1);
+}
+/* friends */
+/* steamdeck icon */
+._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_SteamDeck path.GamepadMode, .GamepadMode ._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_SteamDeck path, ._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_VRIcon path.GamepadMode, .GamepadMode ._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_VRIcon path, ._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_MobilePhone path.GamepadMode, .GamepadMode ._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_MobilePhone path, ._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_BigPicture path.GamepadMode, .GamepadMode ._ae5hG0p6_PersonaStatusIcon.ingame .SVGIcon_BigPicture path {
+  fill: var(--ctp-green);
+}
+._ae5hG0p6_PersonaStatusIcon.online .SVGIcon_SteamDeck path.GamepadMode, .GamepadMode ._ae5hG0p6_PersonaStatusIcon.online .SVGIcon_SteamDeck path, ._ae5hG0p6_PersonaStatusIcon.online .SVGIcon_VRIcon path.GamepadMode, .GamepadMode ._ae5hG0p6_PersonaStatusIcon.online .SVGIcon_VRIcon path, ._ae5hG0p6_PersonaStatusIcon.online .SVGIcon_MobilePhone path.GamepadMode, .GamepadMode ._ae5hG0p6_PersonaStatusIcon.online .SVGIcon_MobilePhone path, ._ae5hG0p6_PersonaStatusIcon.online .SVGIcon_BigPicture path.GamepadMode, .GamepadMode ._ae5hG0p6_PersonaStatusIcon.online .SVGIcon_BigPicture path {
+  fill: var(--ctp-blue);
+}
+/* reaction icons */
+._7fWhymK6_RatingBar ._7fWhymK6_LikeIcon svg, ._7fWhymK6_RatingBar ._7fWhymK6_LikeIcon path, ._7fWhymK6_RatingBar ._7fWhymK6_CommentIcon svg, ._7fWhymK6_RatingBar ._7fWhymK6_CommentIcon path, ._7fWhymK6_RatingBar ._7fWhymK6_ReactionIcon svg, ._7fWhymK6_RatingBar ._7fWhymK6_ReactionIcon path {
+  fill: var(--ctp-subtext0)
+}
+/* recommended */
+/* discorvery queue text */
+._uL3vOzrd_WidgetHeaderSubText {
+  color: var(--ctp-base);
+}
+._uL3vOzrd_WidgetHeaderText{
+  color: var(--ctp-mantle) !important;
+}
+/* discovery queue backgound */
+._uL3vOzrd_WidgetHeaderCtn {
+  background: linear-gradient(77deg in oklab, var(--ctp-lavender) 15%, var(--ctp-sky) 40%, rgba(0,0,0,0) 80%);
+}
+._V4hIzfTZ_DiscoveryQueueWidgetCtn {
+  background: var(--ctp-teal);
+}
+._uL3vOzrd_DiscoveryQueueWidget:hover ._uL3vOzrd_WidgetHeaderCtn, ._uL3vOzrd_DiscoveryQueueWidget.gpfocus ._uL3vOzrd_WidgetHeaderCtn {
+  filter: none;
+}
+/* price badge */
+.BasicUI ._owwS4zpa_StoreSaleDiscountBox {
+  color: var(--ctp-surface0) !important;
+}
+.BasicUI ._owwS4zpa_StoreSaleDiscountBox {
+  background-color: var(--ctp-green);
+}
+/* price badge text */
+.BasicUI ._owwS4zpa_StoreOriginalPrice {
+  color: var(--ctp-subtext0);
+  opacity: 1;
+}
+/* NEW badge */
+._owwS4zpa_StoreSalePriceWidgetContainer ._owwS4zpa_StoreSaleNewItem {
+  background-color: var(--ctp-blue);
+  color: var(--ctp-surface0);
+}
+._2s-O5T3qJJYR2AUq4b9jIN._2xCT1pUf2c9TICHoMcQE0d:not(.Discounted) ._3j4dI1yA7cRfCvK8h406OB {
+  background: transparent;
+  padding-right: 8px;
+  padding: 0px 0px;
+}
+
+/* discovery queue overlay */
+/* background text */
+._Zo4CIgjo_DiscoveryQueueApp {
+  background: var(--ctp-base);
+}
+/* game name */
+._Zo4CIgjo_RightColumn ._Zo4CIgjo_AppName {
+  color: var(--ctp-text);
+}
+/* good review score */
+._zMnqT22P_ReviewScore ._zMnqT22P_ReviewScoreValue._zMnqT22P_ReviewScoreHigh {
+  color: var(--ctp-green);
+}
+/* negative reviews score */
+._zMnqT22P_ReviewScore ._zMnqT22P_ReviewScoreValue._zMnqT22P_ReviewScoreLow {
+  color: var(--ctp-red);
+}
+/* progress bar filled */
+._jj7J5qg1_ProgressCtn ._jj7J5qg1_ProgressDot {
+  background-color: var(--ctp-text);
+}
+/* progress bar unviewed */
+._jj7J5qg1_ProgressDot {
+  background-color: var(--ctp-surface0);
+  opacity: 100%;
+}
+/* you've reached the end text */
+._Zo4CIgjo_SummaryContentCtn ._Zo4CIgjo_SummaryTitle {
+  color: var(--ctp-text);
+}
+/* counters */
+._Zo4CIgjo_SummaryContentCtn ._Zo4CIgjo_SummaryGrid ._Zo4CIgjo_GridItem ._Zo4CIgjo_GridNumber {
+  color: var(--ctp-text);
+}
+/* View link */
+._Zo4CIgjo_DiscoveryQueueCarouselCtn ._Zo4CIgjo_TextLink {
+  color: var(--ctp-sapphire);
+}
+._Zo4CIgjo_DiscoveryQueueCarouselCtn {
+  color: var(--ctp-text);
+}
+._Zo4CIgjo_AppDetailsHeader ._Zo4CIgjo_RightColumn ._Zo4CIgjo_AppName {
+  color: var(--ctp-text);
+}
+._owwS4zpa_StoreSalePriceWidgetContainer._owwS4zpa_SingleLineMode ._owwS4zpa_StoreSalePriceBox {
+  color: var(--ctp-text);
+  font-weight: 400;
+}
+._Zo4CIgjo_WhyRelevant {
+  color: var(--ctp-subtext1);
+}
+._Zo4CIgjo_AppTagsCtn ._Zo4CIgjo_TagEntry {
+  color: var(--ctp-subtext0);
+  background-color: var(--ctp-base);
+}
+._Zo4CIgjo_AppDescription,
+._Zo4CIgjo_RelevantColumn {
+  color: var(--ctp-subtext0);
+}
+._zMnqT22P_ReviewScore ._zMnqT22P_ReviewScoreValue._zMnqT22P_ReviewScoreMixed {
+  color: var(--ctp-yellow);
+}
+._Zo4CIgjo_LearnMoreLink:visited,
+._Zo4CIgjo_LearnMoreLink,
+._Zo4CIgjo_LearnMoreLink.gpfocus {
+  color: var(--ctp-subtext0);
+}
+._Zo4CIgjo_QueueButton {
+  background-color: var(--ctp-base);
+  color: var(--ctp-accent-color);
+}
+._Zo4CIgjo_QueueButton.gpfocus {
+  background-color: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}

@@ -1,0 +1,39 @@
+/*
+LOCK SCREEN
+*/
+
+._duAGi5fn_Container {
+  background: var(--ctp-base);
+}
+._duAGi5fn_NumericButtonOption:active {
+  background-color: var(--ctp-accent-color);
+  color: var(--ctp-base);
+}
+._duAGi5fn_NumericButtonOption:active img {
+  filter: var(--ctp-base-filter);
+}
+._duAGi5fn_DigitIndicator{
+  border-color: var(--ctp-subtext0);
+  background: var(--ctp-base);
+}
+._duAGi5fn_DigitIndicator._duAGi5fn_Filled {
+  border-color: var(--ctp-text);
+  background: var(--ctp-text);
+}
+._duAGi5fn_Details ._duAGi5fn_Prompt {
+  color: var(--ctp-text);
+}
+._duAGi5fn_Details ._duAGi5fn_Directions {
+  color: var(--ctp-subtext0)
+}
+._duAGi5fn_Details ._duAGi5fn_IncorrectPIN {
+  color: var(--ctp-peach);
+}
+
+/* reset pin dialog */
+.mRPNNmT-dIaBARu0lIxjh b {
+  color: var(--ctp-blue);
+}
+._1ur8gz7auRZSLqkJM3L_tZ {
+  color: var(--ctp-peach);
+}
