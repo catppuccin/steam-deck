@@ -5,14 +5,16 @@
 .basicgamecarousel_Play_12eKc .basicgamecarousel_ActionIcon_25Qbo {
   color: var(--ctp-accent-color);
 }
-._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL._213PVSQTmHdo8SK-jkU-m_, ._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL.Stream, ._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL.Connect, ._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL.Launch, ._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL.PlayMusic, ._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL.Play, ._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL.Resume, ._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL.BorrowApp {
-  background: var(--ctp-accent-color);
-  color: var(--ctp-base);
-}
-._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL._2awU7ejQ3Qs_g0XnuSmgOP, ._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL.Download, ._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL.Update, ._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL.PreLoad, ._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL.Install, ._34o03-8cUc3fQX1u650c0L._2XVTVAadkIvrBujZYN5jbL.Pause {
-  background: var(--ctp-accent-color);
-  color: var(--ctp-base);
-}
 .BasicUI ._2AzIX5kl9k6JnxLfR5H4kX.Focusable:focus {
   background: var(--ctp-accent-color) !important;
+}
+
+/* in context menus */
+.O19fZ13-A5w-.I9gEZvVo2Eg-.XIMPVrkcMWM-, .O19fZ13-A5w-.I9gEZvVo2Eg-.Download, .O19fZ13-A5w-.I9gEZvVo2Eg-.Update, .O19fZ13-A5w-.I9gEZvVo2Eg-.PreLoad, .O19fZ13-A5w-.I9gEZvVo2Eg-.Install, .O19fZ13-A5w-.I9gEZvVo2Eg-.Pause,
+.O19fZ13-A5w-.I9gEZvVo2Eg-.MgaegAYKrxw-, .O19fZ13-A5w-.I9gEZvVo2Eg-.Stream, .O19fZ13-A5w-.I9gEZvVo2Eg-.Connect, .O19fZ13-A5w-.I9gEZvVo2Eg-.Launch, .O19fZ13-A5w-.I9gEZvVo2Eg-.PlayMusic, .O19fZ13-A5w-.I9gEZvVo2Eg-.Play, .O19fZ13-A5w-.I9gEZvVo2Eg-.Resume, .O19fZ13-A5w-.I9gEZvVo2Eg-.BorrowApp {
+  background: var(--ctp-accent-color) !important;
+}
+.OTYVuJUC6q4-.Stream, .OTYVuJUC6q4-.Connect, .OTYVuJUC6q4-.Launch, .OTYVuJUC6q4-.PlayMusic, .OTYVuJUC6q4-.Play,
+.OTYVuJUC6q4-.Download, .OTYVuJUC6q4-.Update, .OTYVuJUC6q4-.PreLoad, .OTYVuJUC6q4-.Resume, .OTYVuJUC6q4-.Pause, .OTYVuJUC6q4-.BorrowApp, .OTYVuJUC6q4-.Stop, .OTYVuJUC6q4-.Cancel, .OTYVuJUC6q4-.Install, .OTYVuJUC6q4-.PurchaseApp {
+  background: color-mix(in oklab, var(--ctp-accent-color) 20%, var(--ctp-base));
 }
