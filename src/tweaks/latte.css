@@ -1,8 +1,14 @@
 /* fix contrast and whatnot on latte */
 :root {
-    --ctp-darker-playbar: rgba(var(--ctp-surface0-rgb), .28) !important;
+  --ctp-darker-playbar: rgba(var(--ctp-surface0-rgb), .28) !important;
 }
 
+/* news preview text (class is broken, todo) */
 .UE_Mse5yL68-_H3qFd0Mm {
-    color: var(--ctp-base);
+  color: var(--ctp-base);
+}
+
+/* make hero brighter */
+._--wf8MurgEk- {
+  filter: brightness(110%) !important;
 }
